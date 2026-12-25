@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>下雪的弘信楼 · 吕梁学院楼内漫游</title>
+<meta name="description" content="雪落吕院 · 对比弘信楼前后变化，从 43 张实机画面中选择地点，走进吕梁学院教学楼、宿舍和餐厅。">
+<meta property="og:title" content="穿过弘信楼 · 吕梁学院实机画册">
+<meta property="og:image" content="https://kernova-dev.github.io/snow-at-llu/media/frame-01-d0939b4c3676.webp">
+<meta property="og:url" content="https://kernova-dev.github.io/snow-at-llu/gallery.html">
+<link rel="canonical" href="https://kernova-dev.github.io/snow-at-llu/gallery.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light;--ink:#102a3d;--mist:#526474;--line:#d5dce1;--snow:#f7f8f8;--accent:#8e3e2a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--snow);color:var(--ink);font:16px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer;text-underline-offset:.3em;text-decoration-thickness:1px}
+button{border:0;background:none;padding:0}
+:focus-visible{outline:3px solid #da793c;outline-offset:4px}
+main,header,footer,.bar,.wrap{width:min(1440px,92%);margin:auto}
+header,footer,.line,.bar,.actions,.cap,.nav,.meta{display:flex;align-items:center;gap:1em}
+header{justify-content:space-between;padding:22px 0 21px;border-bottom:1px solid var(--line);font-size:14px}
+header strong{letter-spacing:.24em}
+header span,footer{color:var(--mist)}
+h1,h2,h3,p{margin:0}
+h1,h2,.headline{font-family:"Songti SC","STSong","SimSun",serif}
+h1{font-size:clamp(34px,3.3vw,58px);letter-spacing:.03em;line-height:1.36;font-weight:700;margin:.31em 0}
+.kicker{font-size:12px;letter-spacing:.19em;color:var(--accent);font-weight:700}
+.top{display:grid;grid-template-columns:minmax(300px,32%) minmax(0,1fr);gap:4%;align-items:center;padding:clamp(28px,4vw,64px) 0 40px}
+.intro{max-width:25em}
+.intro p{color:var(--mist);margin-bottom:20px;text-wrap:pretty}
+.actions{gap:8px;flex-wrap:wrap;font-size:14px}
+.btn{padding:11px 17px;border-radius:24px;background:var(--ink);color:white;text-decoration:none}
+.btn:hover{background:#27526f}
+.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px #a0abb3}
+.alt:hover{color:white}
+.meta{font-size:13px;gap:1.2em;margin-top:18px}
+figure{margin:0}
+.compare,.photo{position:relative;background:#213749;aspect-ratio:16/9;overflow:hidden;border-radius:7px}
+.compare{--at:32%;box-shadow:0 10px 29px #1d354521}
+.compare img,.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.compare img,.before{position:absolute;inset:0}
+.before{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+.tag{font-size:13px;background:#091d30c9;color:#fff;position:absolute;left:14px;top:14px;padding:3px 11px;border-radius:20px}
+.after{left:auto;right:14px}
+.compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;appearance:none;background:none;cursor:ew-resize}
+.compare input::-webkit-slider-thumb{appearance:none;width:1px;height:1px;background:transparent}
+.compare input::-moz-range-thumb{width:1px;height:1px;border:none;background:transparent}
+.compare:focus-within{outline:3px solid #be5b39;outline-offset:3px}
+.sep{position:absolute;left:var(--at);top:0;height:100%;width:2px;background:#fff;pointer-events:none}
+.sep:after{content:"‹ ›";display:grid;place-items:center;width:41px;aspect-ratio:1;border-radius:50%;background:white;box-shadow:0 3px 14px #0f1d315c;position:absolute;top:50%;transform:translate(-50%,-50%);font:23px/1 Arial;color:#123146}
+figcaption{margin-top:13px;color:var(--mist);font-size:13px;display:flex;justify-content:space-between;gap:10px}
+nav{position:sticky;top:0;background:#f7f8f8f5;border-block:1px solid var(--line);z-index:2}
+.bar{gap:24px;overflow:auto;white-space:nowrap;scrollbar-width:none}
+.bar button{padding:14px 0 11px;border-bottom:3px solid transparent;font-size:15px}
+.bar button[aria-pressed=true]{color:var(--accent);border-color:currentColor;font-weight:700}
+.bar button span{font:12px/1 Georgia;margin-left:.45em;color:var(--mist)}
+section{padding-top:38px}
+section[hidden]{display:none}
+h2{font-size:clamp(22px,2.1vw,34px)}
+.line{justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:19px}
+.line p{font-size:14px;color:var(--mist)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px 20px}
+section:first-of-type .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photo{display:block;width:100%;-webkit-tap-highlight-color:transparent}
+.photo:active{opacity:.91}
+.photo img{transition:transform .35s}
+.photo:hover img{transform:scale(1.026)}
+.cap{justify-content:space-between;padding:10px 0 5px;gap:8px}
+.cap small,.cap a{color:var(--mist);font-size:13px}
+.cap a{flex-shrink:0}
+.cap h3{font-size:16px;line-height:1.58}
+footer{border-top:1px solid var(--line);justify-content:space-between;font-size:14px;padding:30px 0 46px;margin-top:42px}
+footer a{flex-shrink:0}
+dialog{border:0;padding:0;max-width:none;max-height:none;width:100vw;height:100vh;height:100dvh;background:#091521;color:white;overscroll-behavior:contain}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+dialog::backdrop{background:#091521}
+body:has(dialog[open]){overflow:hidden}
+.nav{justify-content:space-between;padding:8px max(3vw,16px);font-size:15px;gap:9px}
+.nav button{min-height:38px;min-width:38px;padding:0 8px}
+.nav button:hover,.nav a:hover{color:#ffc38e}
+.nav a{white-space:nowrap;font-size:14px}
+.nav strong{margin-right:auto}
+#large{width:100%;height:100%;object-fit:contain;touch-action:pan-y pinch-zoom}
+@media(max-width:1080px){
+.top{grid-template-columns:1fr;gap:28px}
+.intro{max-width:none}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:670px){
+body{font-size:15px}
+header{font-size:12px}
+.grid,section:first-of-type .grid{grid-template-columns:1fr;gap:16px}
+figcaption,.nav{font-size:12px}
+.nav{padding:8px 10px;gap:5px}
+.nav a{font-size:13px}
+.bar{gap:19px}
+footer{align-items:start;flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){.photo img{transition:none}}
+#phone{width:fit-content;height:fit-content;max-width:95vw;max-height:99dvh;padding:18px 24px;text-align:center;color:var(--ink);background:white;border-radius:14px}
+#phone[open]{display:block}
+#phone::backdrop{background:#061525ca}
+#phone img{width:min(310px,74vw,56vh);aspect-ratio:1;display:block;margin:10px auto 0;image-rendering:pixelated}
+#phone p{font-size:13px;color:var(--mist)}
+#phone button{font-size:14px;padding:6px 12px;margin-top:7px;color:var(--accent)}
+#qrStart{font-weight:600;color:var(--accent);white-space:nowrap}
+#scan{color:#ffcb9f;white-space:nowrap}
+@media(max-width:450px){.nav button{padding:0 3px;white-space:nowrap}.nav a{font-size:12px}.meta{gap:12px;font-size:12px}}
+@media(max-height:510px){#phone{padding:8px 17px}#phone img{margin-top:2px}#phone button{margin-top:3px}}
+</style>
+</head>
+<body>
+<header><strong>雪落吕院</strong><span>吕梁学院　/　冬日实机影像</span></header>
+<main class="top">
+  <div class="intro">
+    <div class="kicker">日暮　·　中雪　　01 / 43</div>
+    <h1>穿过弘信楼</h1>
+    <p>迎着雪走过弘信楼西侧的广场，在门楼下右转进南厅，沿楼梯上三楼。沿着指引在走廊尽头左转，就能找到 309 机房。</p>
+    <div class="actions"><a class="btn" href="./?at=hongxin&amp;walk=1">从楼前出发　→</a><a class="btn alt" href="./?at=jinsui&amp;walk=1">从晋绥广场出发</a></div>
+    <div class="meta"><button id="qrStart">手机扫码进楼</button><a href="media/hongxin-309.mp4">进楼短片 · 61 秒</a><a href="./">从南门开始</a></div>
+  </div>
+  <figure>
+    <div class="compare">
+      <img src="media/frame-01-d0939b4c3676.webp" data-shot="01-hongxin" alt="改建后的弘信楼模型">
+      <div class="before"><img src="media/frame-00-80cc62f0ba76.webp" data-shot="00-before" alt="之前的弘信楼模型"></div>
+      <span class="tag">调整前</span><span class="tag after">本次</span><i class="sep"></i>
+      <input aria-label="拖动对比两版弘信楼" type="range" min="0" max="100" value="32">
+    </div>
+    <figcaption><span>拖动分隔线看两版模型</span><span>同一机位与天气 · 1920 × 1080</span></figcaption>
+  </figure>
+</main>
+<nav aria-label="筛选实机画面"><div class="bar">
+  <button aria-pressed="true">全部<span>43</span></button>
+  <button aria-pressed="false">楼外<span>4</span></button>
+  <button aria-pressed="false">弘信楼内<span>13</span></button>
+  <button aria-pressed="false">其他教学楼<span>13</span></button>
+  <button aria-pressed="false">学生公寓<span>6</span></button>
+  <button aria-pressed="false">餐厅<span>7</span></button>
+</div></nav>
+<div id="gallery">
+<section class="wrap">
+  <div class="line"><h2>弘信楼 · 两侧与门楼</h2><p>先看西立面，穿过门楼后再回望东侧。</p></div>
+  <div class="grid">
+    <article>
+      <button class="photo" type="button" aria-label="放大查看英雄广场一侧 弘信楼西立面"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/frame-01-d0939b4c3676.webp" data-full="media/frame-01-d0939b4c3676.webp" alt="英雄广场一侧 弘信楼西立面"></button>
+      <div class="cap"><div><small>01　英雄广场一侧</small><h3>弘信楼西立面</h3></div><a href="./?at=hongxin">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看从西向东 门楼下的通廊"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-02-9b837d0fd892.webp" data-full="media/frame-02-e0bead9be6b3.webp" alt="从西向东 门楼下的通廊"></button>
+      <div class="cap"><div><small>02　从西向东</small><h3>门楼下的通廊</h3></div><a href="./?at=hongxin-pass">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看草坪一侧 弘信楼东立面"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-03-2df6968d625c.webp" data-full="media/frame-03-c6b4d12242e5.webp" alt="草坪一侧 弘信楼东立面"></button>
+      <div class="cap"><div><small>03　草坪一侧</small><h3>弘信楼东立面</h3></div><a href="./?at=hongxin-east">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看回望弘信楼 晋绥广场"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-04-5018402742d8.webp" data-full="media/frame-04-30a7d591d1da.webp" alt="回望弘信楼 晋绥广场"></button>
+      <div class="cap"><div><small>04　回望弘信楼</small><h3>晋绥广场</h3></div><a href="./?at=jinsui">到这里走走 →</a></div>
+    </article>
+  </div>
+</section>
+<section class="wrap">
+  <div class="line"><h2>弘信楼 · 从门厅上楼</h2><p>309 的蓝地胶、绿椅和 409 的蓝窗帘、线形灯带可分别对照。</p></div>
+  <div class="grid">
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼北厅 · 1F 一层门厅"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-05-1617b71caceb.webp" data-full="media/frame-05-d4404e17094a.webp" alt="弘信楼北厅 · 1F 一层门厅"></button>
+      <div class="cap"><div><small>05　弘信楼北厅 · 1F</small><h3>一层门厅</h3></div><a href="./?at=xin-lobby">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼北厅 · 1F 公共机房"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-06-ad18532adc76.webp" data-full="media/frame-06-8167f73acca6.webp" alt="弘信楼北厅 · 1F 公共机房"></button>
+      <div class="cap"><div><small>06　弘信楼北厅 · 1F</small><h3>公共机房</h3></div><a href="./?at=computer">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼北厅 · 2F 207 软件测试实验室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-07-83d8c19bfb92.webp" data-full="media/frame-07-297d4512619c.webp" alt="弘信楼北厅 · 2F 207 软件测试实验室"></button>
+      <div class="cap"><div><small>07　弘信楼北厅 · 2F</small><h3>207 软件测试实验室</h3></div><a href="./?at=xin207">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼南厅 · 2F 208 大数据实验室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-08-e5df1c7cfdd2.webp" data-full="media/frame-08-e1a5feb1256e.webp" alt="弘信楼南厅 · 2F 208 大数据实验室"></button>
+      <div class="cap"><div><small>08　弘信楼南厅 · 2F</small><h3>208 大数据实验室</h3></div><a href="./?at=xin208">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼南厅 · 2F 209 人工智能基础实验室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-09-435e5399a022.webp" data-full="media/frame-09-13c9996dac96.webp" alt="弘信楼南厅 · 2F 209 人工智能基础实验室"></button>
+      <div class="cap"><div><small>09　弘信楼南厅 · 2F</small><h3>209 人工智能基础实验室</h3></div><a href="./?at=xin209">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼北厅 · 3F 301 硬件实验室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-10-2f26ac0ac443.webp" data-full="media/frame-10-c2a1af342743.webp" alt="弘信楼北厅 · 3F 301 硬件实验室"></button>
+      <div class="cap"><div><small>10　弘信楼北厅 · 3F</small><h3>301 硬件实验室</h3></div><a href="./?at=xin301">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼北厅 · 3F 305 操作系统实验室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-11-cc96663f15e3.webp" data-full="media/frame-11-7a887f250798.webp" alt="弘信楼北厅 · 3F 305 操作系统实验室"></button>
+      <div class="cap"><div><small>11　弘信楼北厅 · 3F</small><h3>305 操作系统实验室</h3></div><a href="./?at=xin305">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼南厅 · 3F 306 软件实验室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-12-f9c63b00a344.webp" data-full="media/frame-12-550c57e1faba.webp" alt="弘信楼南厅 · 3F 306 软件实验室"></button>
+      <div class="cap"><div><small>12　弘信楼南厅 · 3F</small><h3>306 软件实验室</h3></div><a href="./?at=xin306">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼南厅 · 3F 309 培训机房"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-13-2774f7d1ad05.webp" data-full="media/frame-13-6527df7a58a4.webp" alt="弘信楼南厅 · 3F 309 培训机房"></button>
+      <div class="cap"><div><small>13　弘信楼南厅 · 3F</small><h3>309 培训机房</h3></div><a href="./?at=xin309">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼南厅 · 3F 回看机房"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-14-5cfafbe0104b.webp" data-full="media/frame-14-a734facef66d.webp" alt="弘信楼南厅 · 3F 回看机房"></button>
+      <div class="cap"><div><small>14　弘信楼南厅 · 3F</small><h3>回看机房</h3></div><a href="./?at=xin309-back">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼南厅 · 4F 409 培训机房"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-15-06ece104c3a0.webp" data-full="media/frame-15-b0dc4f9f99c4.webp" alt="弘信楼南厅 · 4F 409 培训机房"></button>
+      <div class="cap"><div><small>15　弘信楼南厅 · 4F</small><h3>409 培训机房</h3></div><a href="./?at=xin409">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼南厅 · 4F 窗边座位"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-16-1a9198c31f06.webp" data-full="media/frame-16-7fae830ef9ae.webp" alt="弘信楼南厅 · 4F 窗边座位"></button>
+      <div class="cap"><div><small>16　弘信楼南厅 · 4F</small><h3>窗边座位</h3></div><a href="./?at=xin409-side">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘信楼北厅 · 3F 过廊看广场"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-17-7b30ccd20fa8.webp" data-full="media/frame-17-fc81729aa626.webp" alt="弘信楼北厅 · 3F 过廊看广场"></button>
+      <div class="cap"><div><small>17　弘信楼北厅 · 3F</small><h3>过廊看广场</h3></div><a href="./?at=xin-west">到这里走走 →</a></div>
+    </article>
+  </div>
+</section>
+<section class="wrap">
+  <div class="line"><h2>教学楼 · 教室与实训室</h2><p>从阶梯教室的后排走上讲台，或去艺术楼找琴房。</p></div>
+  <div class="grid">
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘博楼 B · 1F B 阶 101"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-18-58f20ec559f7.webp" data-full="media/frame-18-9cb2fed38894.webp" alt="弘博楼 B · 1F B 阶 101"></button>
+      <div class="cap"><div><small>18　弘博楼 B · 1F</small><h3>B 阶 101</h3></div><a href="./?at=lecture">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘博楼 B · 1F 从讲台看阶梯席"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-19-829bef25342e.webp" data-full="media/frame-19-26dc5e5ae6b3.webp" alt="弘博楼 B · 1F 从讲台看阶梯席"></button>
+      <div class="cap"><div><small>19　弘博楼 B · 1F</small><h3>从讲台看阶梯席</h3></div><a href="./?at=lecture-board">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘博楼 B · 2F B 208"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-20-32bf015d345f.webp" data-full="media/frame-20-91fe47fd7afb.webp" alt="弘博楼 B · 2F B 208"></button>
+      <div class="cap"><div><small>20　弘博楼 B · 2F</small><h3>B 208</h3></div><a href="./?at=b208">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘博楼 A · 3F A 308"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-21-5fcde0e20a12.webp" data-full="media/frame-21-4464bd13f5b4.webp" alt="弘博楼 A · 3F A 308"></button>
+      <div class="cap"><div><small>21　弘博楼 A · 3F</small><h3>A 308</h3></div><a href="./?at=a308">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘博楼 B · 3F 纸桥模型"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-22-c3fe83fced07.webp" data-full="media/frame-22-6cc662b33f61.webp" alt="弘博楼 B · 3F 纸桥模型"></button>
+      <div class="cap"><div><small>22　弘博楼 B · 3F</small><h3>纸桥模型</h3></div><a href="./?at=paper-bridge">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘礼楼 · 5F 519 研讨教室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-23-3ca27d70c272.webp" data-full="media/frame-23-a0286c030941.webp" alt="弘礼楼 · 5F 519 研讨教室"></button>
+      <div class="cap"><div><small>23　弘礼楼 · 5F</small><h3>519 研讨教室</h3></div><a href="./?at=li519">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘毅楼 · 1F 1C 101"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-24-38ddb2167b34.webp" data-full="media/frame-24-d3ea1807dd92.webp" alt="弘毅楼 · 1F 1C 101"></button>
+      <div class="cap"><div><small>24　弘毅楼 · 1F</small><h3>1C 101</h3></div><a href="./?at=yi-lecture">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘智楼 · 1F 学术报告厅"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-25-20cd335ceaba.webp" data-full="media/frame-25-9df30ab2bcce.webp" alt="弘智楼 · 1F 学术报告厅"></button>
+      <div class="cap"><div><small>25　弘智楼 · 1F</small><h3>学术报告厅</h3></div><a href="./?at=auditorium">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘远楼 · 2F 模型制作室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-26-f78258e13e22.webp" data-full="media/frame-26-7569d68bc875.webp" alt="弘远楼 · 2F 模型制作室"></button>
+      <div class="cap"><div><small>26　弘远楼 · 2F</small><h3>模型制作室</h3></div><a href="./?at=model-room">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看弘远楼 · 4F BIM 教室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-27-af877fa9492e.webp" data-full="media/frame-27-60b7ddcc3003.webp" alt="弘远楼 · 4F BIM 教室"></button>
+      <div class="cap"><div><small>27　弘远楼 · 4F</small><h3>BIM 教室</h3></div><a href="./?at=bim">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看艺术楼 · 1F 艺术楼中庭"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-28-75f83ff027f1.webp" data-full="media/frame-28-984773b760e5.webp" alt="艺术楼 · 1F 艺术楼中庭"></button>
+      <div class="cap"><div><small>28　艺术楼 · 1F</small><h3>艺术楼中庭</h3></div><a href="./?at=art-court">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看艺术楼 · 1F 钢琴琴房"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-29-01ec5d2940d4.webp" data-full="media/frame-29-d2c1ebf47eba.webp" alt="艺术楼 · 1F 钢琴琴房"></button>
+      <div class="cap"><div><small>29　艺术楼 · 1F</small><h3>钢琴琴房</h3></div><a href="./?at=piano">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看艺术楼 · 1F 美术画室"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-30-5176402818bf.webp" data-full="media/frame-30-7c3b1b9ace79.webp" alt="艺术楼 · 1F 美术画室"></button>
+      <div class="cap"><div><small>30　艺术楼 · 1F</small><h3>美术画室</h3></div><a href="./?at=studio">到这里走走 →</a></div>
+    </article>
+  </div>
+</section>
+<section class="wrap">
+  <div class="line"><h2>学生公寓 · 生活区</h2><p>两类六人间展示不同窗形，实际房型和床位数会有差异。</p></div>
+  <div class="grid">
+    <article>
+      <button class="photo" type="button" aria-label="放大查看文华苑 · 1F 方窗六人间"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-31-e0662e203d47.webp" data-full="media/frame-31-a880a5fe4117.webp" alt="文华苑 · 1F 方窗六人间"></button>
+      <div class="cap"><div><small>31　文华苑 · 1F</small><h3>方窗六人间</h3></div><a href="./?at=dorm">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看文华苑 · 1F 阳台回望"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-32-50fdeffd733f.webp" data-full="media/frame-32-a5a9e19440df.webp" alt="文华苑 · 1F 阳台回望"></button>
+      <div class="cap"><div><small>32　文华苑 · 1F</small><h3>阳台回望</h3></div><a href="./?at=balcony">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看文达苑 · 1F 拱窗六人间"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-33-146c4a1084f5.webp" data-full="media/frame-33-312b4ee5b180.webp" alt="文达苑 · 1F 拱窗六人间"></button>
+      <div class="cap"><div><small>33　文达苑 · 1F</small><h3>拱窗六人间</h3></div><a href="./?at=wenda-room">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看文达苑 · 1F 阳台回望"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-34-b5edb4578396.webp" data-full="media/frame-34-5220c3b11b87.webp" alt="文达苑 · 1F 阳台回望"></button>
+      <div class="cap"><div><small>34　文达苑 · 1F</small><h3>阳台回望</h3></div><a href="./?at=arch">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看文华苑 · 1F 公寓走廊"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-35-bbe895e95941.webp" data-full="media/frame-35-9e4ab141b06b.webp" alt="文华苑 · 1F 公寓走廊"></button>
+      <div class="cap"><div><small>35　文华苑 · 1F</small><h3>公寓走廊</h3></div><a href="./?at=hall-hua">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看文华苑 · 2F 洗衣房"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-36-81c9b6e01639.webp" data-full="media/frame-36-78a8d35bb596.webp" alt="文华苑 · 2F 洗衣房"></button>
+      <div class="cap"><div><small>36　文华苑 · 2F</small><h3>洗衣房</h3></div><a href="./?at=wash-hua">到这里走走 →</a></div>
+    </article>
+  </div>
+</section>
+<section class="wrap">
+  <div class="line"><h2>餐厅 · 窗口与座席</h2><p>在怡丁轩与凤凰餐厅的上下两层看窗口与就餐区。</p></div>
+  <div class="grid">
+    <article>
+      <button class="photo" type="button" aria-label="放大查看怡丁轩餐厅 · 1F 浙大新宇餐厅"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-37-fd6adae7b184.webp" data-full="media/frame-37-bbde4ec7f038.webp" alt="怡丁轩餐厅 · 1F 浙大新宇餐厅"></button>
+      <div class="cap"><div><small>37　怡丁轩餐厅 · 1F</small><h3>浙大新宇餐厅</h3></div><a href="./?at=canteen">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看怡丁轩餐厅 · 1F 新宇档口"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-38-b19c9faa7519.webp" data-full="media/frame-38-5b60d5a9a0c0.webp" alt="怡丁轩餐厅 · 1F 新宇档口"></button>
+      <div class="cap"><div><small>38　怡丁轩餐厅 · 1F</small><h3>新宇档口</h3></div><a href="./?at=canteen-window">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看怡丁轩餐厅 · 2F 乐味餐厅"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-39-47ce84a49f68.webp" data-full="media/frame-39-ea831d9fbb28.webp" alt="怡丁轩餐厅 · 2F 乐味餐厅"></button>
+      <div class="cap"><div><small>39　怡丁轩餐厅 · 2F</small><h3>乐味餐厅</h3></div><a href="./?at=lewei">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看怡丁轩餐厅 · 2F 乐味档口"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-40-976a36ab9797.webp" data-full="media/frame-40-9416b58815a1.webp" alt="怡丁轩餐厅 · 2F 乐味档口"></button>
+      <div class="cap"><div><small>40　怡丁轩餐厅 · 2F</small><h3>乐味档口</h3></div><a href="./?at=dumpling">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看凤凰餐厅 · 1F 一楼就餐区"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-41-11d9b5efc889.webp" data-full="media/frame-41-2981598e4f1c.webp" alt="凤凰餐厅 · 1F 一楼就餐区"></button>
+      <div class="cap"><div><small>41　凤凰餐厅 · 1F</small><h3>一楼就餐区</h3></div><a href="./?at=phoenix-hall">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看凤凰餐厅 · 1F 小笼蒸面"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-42-a466cfda92d3.webp" data-full="media/frame-42-b370aef12b3a.webp" alt="凤凰餐厅 · 1F 小笼蒸面"></button>
+      <div class="cap"><div><small>42　凤凰餐厅 · 1F</small><h3>小笼蒸面</h3></div><a href="./?at=noodles">到这里走走 →</a></div>
+    </article>
+    <article>
+      <button class="photo" type="button" aria-label="放大查看凤凰餐厅 · 2F 二楼就餐区"><img width="1920" height="1080" loading="lazy" decoding="async" src="media/tile-43-8a02f191dab6.webp" data-full="media/frame-43-17fccaf922f0.webp" alt="凤凰餐厅 · 2F 二楼就餐区"></button>
+      <div class="cap"><div><small>43　凤凰餐厅 · 2F</small><h3>二楼就餐区</h3></div><a href="./?at=feng-upstairs">到这里走走 →</a></div>
+    </article>
+  </div>
+</section>
+</div>
+<footer><span>均为漫游程序渲染的画面。室内取代表性空间，楼层连接、门位和陈设含估算，不能用来实地导航。</span><a href="https://github.com/kernova-dev/snow-at-llu#弘信楼与室内取材" target="_blank" rel="noopener">查看取材说明 ↗</a></footer>
+<dialog aria-label="实机画面预览">
+  <div class="nav"><span id="index"></span><strong id="name"></strong><button id="close" aria-label="关闭预览">关闭 ×</button></div>
+  <img id="large" alt="">
+  <div class="nav"><button id="prev">‹ 上一张</button><a id="open">进入场景</a><button id="scan">手机扫码</button><a id="online" target="_blank" rel="noopener">新窗口 ↗</a><button id="next">下一张 ›</button></div>
+</dialog>
+<dialog id="phone" aria-labelledby="destination">
+  <strong id="destination"></strong>
+  <img id="qr" alt="打开在线三维场景的二维码">
+  <p>手机相机扫码，建议用系统浏览器打开</p>
+  <button id="changeWay">改从晋绥广场出发</button>
+  <button id="closeQR">关闭 ×</button>
+</dialog>
+<script>
+const $=s=>document.querySelector(s)
+const range=$('input')
+range.addEventListener('input',()=>$('.compare').style.setProperty('--at',range.value+'%'))
+const buttons=Array.from(document.querySelectorAll('.bar button'))
+const regions=Array.from(document.querySelectorAll('section'))
+buttons.forEach((b,i)=>b.onclick=()=>{
+  buttons.forEach(q=>q.setAttribute('aria-pressed',String(q===b)))
+  regions.forEach((r,j)=>r.hidden=!!i&&i!==j+1)
+  $('nav').scrollIntoView({block:'start'})
+  b.scrollIntoView({block:'nearest',inline:'nearest'})
+})
+const photos=Array.from(document.querySelectorAll('article'))
+const pop=$('dialog'),img=$('#large')
+function mobileView(key,caption){
+  $('#destination').textContent=caption
+  $('#qr').src='media/qr-'+key+'.png'
+  const route=key==='walk'||key==='jinsui-walk'
+  $('#changeWay').hidden=!route
+  $('#changeWay').textContent=key==='walk'?'改从晋绥广场出发':'改从楼前出发'
+  $('#changeWay').onclick=()=>key==='walk'?mobileView('jinsui-walk','晋绥广场 → 309 机房'):mobileView('walk','弘信楼前 → 309 机房')
+  if(!$('#phone').open)$('#phone').showModal()
+}
+$('#qrStart').onclick=()=>mobileView('walk','弘信楼前 → 309 机房')
+$('#scan').onclick=()=>mobileView($('#open').getAttribute('href').split('?at=')[1],img.alt)
+$('#closeQR').onclick=()=>$('#phone').close()
+$('#phone').onclick=e=>{if(e.target===$('#phone'))$('#phone').close()}
+let selection,at,swipe
+function show(index){
+  at=(index+selection.length)%selection.length
+  const el=selection[at],pic=el.querySelector('img')
+  img.src=pic.src;img.alt=pic.alt
+  const hi=new Image()
+  hi.onload=()=>{if(selection[at]===el)img.src=hi.src}
+  hi.src=pic.dataset.full
+  $('#name').textContent=pic.alt
+  $('#index').textContent=String(at+1).padStart(2,'0')+' / '+selection.length
+  const href=el.querySelector('a').getAttribute('href')
+  $('#open').href=href
+  $('#online').href='https://kernova-dev.github.io/snow-at-llu/?at='+href.split('?at=')[1]
+}
+photos.forEach(el=>el.querySelector('button').onclick=()=>{
+  selection=photos.filter(el=>!el.closest('section').hidden)
+  show(selection.indexOf(el));pop.showModal()
+})
+$('#close').onclick=()=>pop.close()
+$('#prev').onclick=()=>show(at-1)
+$('#next').onclick=()=>show(at+1)
+pop.onkeydown=e=>{
+  if(e.key==='ArrowLeft')show(at-1)
+  if(e.key==='ArrowRight')show(at+1)
+}
+img.onpointerdown=e=>{swipe=[e.clientX,e.clientY]}
+img.onpointercancel=()=>{swipe=null}
+img.onpointerup=e=>{
+  if(!swipe)return
+  const x=e.clientX-swipe[0],y=e.clientY-swipe[1]
+  if(Math.abs(x)>Math.max(50,Math.abs(y)*1.5))show(at+(x>0?-1:1))
+  swipe=null
+}
+</script>
+</body></html>
