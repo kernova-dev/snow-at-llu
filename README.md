@@ -1,10 +1,26 @@
 # 雪落吕院
 
-[打开吕梁学院雪景漫游](https://kernova-dev.github.io/snow-at-llu/) · [25 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 48 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 61 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+[打开吕梁学院雪景漫游](https://kernova-dev.github.io/snow-at-llu/) · [37 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 84 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 65 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
 
 在实机画册中拖动分隔线比较弘信楼的两版外观。点一张图放大，然后选“进入场景”或“手机扫码”，即可从图中的位置开始逛。也可以用手机扫[楼前进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-walk.png)或[晋绥广场进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-jinsui-walk.png)。
 
 从学院路南门出发，沿大明湖西岸走上吕子桥，经过英雄广场，走进逸夫图书馆二楼门厅。地图上可选 28 个地点。也可以从[弘信楼西面](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front)、[艺术楼琴房上空](https://kernova-dev.github.io/snow-at-llu/?at=arts-roof)、[东北转盘](https://kernova-dev.github.io/snow-at-llu/?at=market)开始，或从[北篮球场旁走进文韬苑](https://kernova-dev.github.io/snow-at-llu/?at=tao-room&walk=1)。
+
+## 从教室走到教室
+
+[弘信楼西面夜景](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-photo) · [门楼新旧对照](https://kernova-dev.github.io/snow-at-llu/buildings.html#hongxin-photo) · [309 机房新旧对照](https://kernova-dev.github.io/snow-at-llu/buildings.html#xin309) · [409 机房新旧对照](https://kernova-dev.github.io/snow-at-llu/buildings.html#xin409)
+
+点路线会从起点自动步行，拖动画面或推摇杆可随时接手。也可以在「楼内漫游」里选下列建筑，再点楼层图下方的「步行体验」。
+
+| 路线 | 途中可以看什么 |
+| --- | --- |
+| [弘信楼 301 → 309](https://kernova-dev.github.io/snow-at-llu/?at=xin301&to=xin309) | 从北厅老式机房出发，过三层门楼，沿南厅的侧廊进 309。也能从 [409](https://kernova-dev.github.io/snow-at-llu/?at=xin409&to=xin-west-4) 反向走回四层过廊 |
+| [弘博楼 A 座 → B 210](https://kernova-dev.github.io/snow-at-llu/?at=bo-a-link&to=b210) | 穿过二层西连廊，透过两侧的窗子看内院，走进黄色护墙的智慧教室 |
+| [弘毅楼 1C-201 → B 阶 204](https://kernova-dev.github.io/snow-at-llu/?at=yi-moral&to=yi204) | 离开道德讲堂的蓝色座席，沿走廊到另一间木色椅背的阶梯教室 |
+| [弘礼楼 113 → 115](https://kernova-dev.github.io/snow-at-llu/?at=li113&to=li115) | 经过首层门厅，对比两间会议室的吊顶、座椅与灯光 |
+| [弘智楼报告厅 → 八层会议室](https://kernova-dev.github.io/snow-at-llu/?at=auditorium&to=conference) | 全程沿楼梯上楼，可用加速键缩短时间 |
+
+还有 [弘博楼 B 阶 103](https://kernova-dev.github.io/snow-at-llu/?at=b103)、[B 阶 203](https://kernova-dev.github.io/snow-at-llu/?at=b203)、[B 211](https://kernova-dev.github.io/snow-at-llu/?at=b211)、[弘毅楼 2C-201](https://kernova-dev.github.io/snow-at-llu/?at=yi201)、[1A-311](https://kernova-dev.github.io/snow-at-llu/?at=yi311)、[3B-308](https://kernova-dev.github.io/snow-at-llu/?at=yi308) 和 [3A-407 奖牌墙](https://kernova-dev.github.io/snow-at-llu/?at=yi407-awards)。画册里放大带有参考链接的画面，可在上方打开对应的公开原文。
 
 ## 走进弘信楼
 
@@ -23,7 +39,7 @@
 | 运动 | [从馆外走到池边](https://kernova-dev.github.io/snow-at-llu/?at=pool-deck&walk=1) · [标准泳池](https://kernova-dev.github.io/snow-at-llu/?at=pool-deck) · [出发台](https://kernova-dev.github.io/snow-at-llu/?at=pool-start) · [浅水区](https://kernova-dev.github.io/snow-at-llu/?at=pool-play) |
 | 餐厅 | [怡丁轩一楼新宇](https://kernova-dev.github.io/snow-at-llu/?at=canteen) · [二楼乐味](https://kernova-dev.github.io/snow-at-llu/?at=lewei) · [凤凰餐厅小笼蒸面](https://kernova-dev.github.io/snow-at-llu/?at=noodles) · [凤凰餐厅二楼](https://kernova-dev.github.io/snow-at-llu/?at=feng-upstairs) |
 
-楼内菜单有 15 组、124 个取景点，同一间教室可能有多个视角。图书馆二楼门厅另列。只开放有代表性的空间。没有公开平面图的区域按照片和建筑外形估算，不能由模型推断真实寝室、楼梯或教室所在位置。
+楼内菜单有 15 组、187 个取景点，同一间教室可能有多个视角。图书馆二楼门厅另列。只开放有代表性的空间。没有公开平面图的区域按照片和建筑外形估算，不能由模型推断真实寝室、楼梯或教室所在位置。
 
 ## 逛校园
 
@@ -70,16 +86,35 @@
 | 弘信楼实验室 | [校方实验室简介第 46–50 页](https://pjb.llu.edu.cn/__local/0/95/1F/9A66A0939FFB04A23CEA4FEE9F1_8121091B_181C0DC.pdf#page=46) · [第 156 页](https://pjb.llu.edu.cn/__local/0/95/1F/9A66A0939FFB04A23CEA4FEE9F1_8121091B_181C0DC.pdf#page=156) | 使用可检索到的房号、实验室名称、面积和设备数量。207、208、209、301、305、306 的桌列、门窗和南北分配为模拟排布，未取得各层施工图 |
 | 弘博楼 B 座 | [B104、B107、B 阶 101](https://jjglx.llu.edu.cn/info/2045/10661.htm) · [B208、B210](https://wlx.llu.edu.cn/info/2234/9915.htm) · [B 阶 301](https://jzx.llu.edu.cn/info/1974/25263.htm) | 阶梯席、联排课桌、讲台、黑板和纸桥模型 |
 | 弘博楼 A 座与弘礼楼 | [A308](https://jzx.llu.edu.cn/info/1974/24283.htm) · [A409](https://wlx.llu.edu.cn/info/2400/14545.htm) · [A511](https://wlx.llu.edu.cn/info/2234/13565.htm) · [弘礼楼 519](https://zwx.llu.edu.cn/info/1301/25485.htm) | 活动室、研讨桌、座椅及教室配色 |
-| 弘智楼、弘毅楼 | [一层报告厅](https://sxx.llu.edu.cn/info/1624/9128.htm) · [八层会议室](https://hzjlb.llu.edu.cn/info/1361/3981.htm) · [走廊](https://gyzcc.llu.edu.cn/info/1006/9564.htm) · [1C101](https://wlx.llu.edu.cn/info/2580/12715.htm) · [B308](https://kygcx.llu.edu.cn/info/1623/41314.htm) · [1A404](https://sxx.llu.edu.cn/info/1624/5518.htm) · [2C201](https://smkxx.llu.edu.cn/info/1292/19723.htm) | 红色阶梯座椅、木饰面、会议桌和多媒体教室。弘毅楼的不同分区合并到同一组楼层中 |
+| 弘智楼、弘毅楼 | [一层报告厅](https://sxx.llu.edu.cn/info/1624/9128.htm) · [八层会议室](https://hzjlb.llu.edu.cn/info/1361/3981.htm) · [走廊](https://gyzcc.llu.edu.cn/info/1006/9564.htm) · [1C101](https://wlx.llu.edu.cn/info/2580/12715.htm) · [B308](https://kygcx.llu.edu.cn/info/1623/41314.htm) · [1A404](https://sxx.llu.edu.cn/info/1624/5518.htm) · [2C201](https://smkxx.llu.edu.cn/info/1292/19723.htm) | 红色阶梯座椅、木饰面、会议桌和多媒体教室。弘毅楼三排楼和区间教室共用一个楼层菜单 |
 | 艺术楼、弘远楼 | [艺术系教学环境](https://ysx.llu.edu.cn/info/1372/1916.htm) · [弘远楼课堂](https://www.llu.edu.cn/info/1221/55661.htm) · [建筑系实验室](https://jzx.llu.edu.cn/info/1432/13862.htm) · [BIM 教室](https://pjb.llu.edu.cn/__local/0/95/1F/9A66A0939FFB04A23CEA4FEE9F1_8121091B_181C0DC.pdf#page=127) · [模型制作室](https://pjb.llu.edu.cn/__local/0/95/1F/9A66A0939FFB04A23CEA4FEE9F1_8121091B_181C0DC.pdf#page=135) | 中庭、弧形走廊、琴房、画架与实训设备。教室间的路线和模型展品为设计补充 |
 | 文华苑、文达苑 | [公寓室内](https://ysx.llu.edu.cn/info/1288/1769.htm) · [文达苑](https://zwx.llu.edu.cn/info/1301/24965.htm) · [后勤影像](https://hqc.llu.edu.cn/info/1710/7471.htm) · [历年住宿条件](https://ysx.llu.edu.cn/info/1288/1738.htm) · [学生问卷](https://new.colleges.chat/universities/lv-liang-xue-yuan/) | 床架、桌柜、暖气、阳台和窗形。16 栋楼沿用两类六人间样板，开放前两层的典型房间，实际床位数和房型会有差异 |
 | 怡丁轩、凤凰餐厅 | [餐厅指南](https://hqc.llu.edu.cn/info/1697/6691.htm) · [后勤图组](https://hqc.llu.edu.cn/info/1696/6831.htm) · [档口照片](https://hqc.llu.edu.cn/info/1710/7241.htm) · [服务设施](https://hqc.llu.edu.cn/info/1710/7441.htm) | 两层就餐区、桌凳颜色、包柱和窗口。招牌、餐品为示例，商户及陈设会变化 |
 
 [B 站毕业影像](https://www.bilibili.com/video/BV13K4y137Hc/?t=108)约 1 分 48 秒至 1 分 56 秒可见联排课桌与分块黑板。[宿舍夜景](https://www.bilibili.com/video/BV1Zje564En3/)用来核对床栏和长条灯。[校园路线](https://www.bilibili.com/video/BV1NCk1zfEcs/?t=61)及[抖音雨天乐跑](https://www.douyin.com/video/7436345564909800764)只作室外参考。部分抖音结果与[小红书检索](https://www.xiaohongshu.com/search_result?keyword=吕梁学院%20宿舍)受登录限制，未核实的内容没有用作室内依据。未收录学生视频、人物照片或原声。
 
+### 教学楼补充取材
+
+[毕业班影像](https://www.bilibili.com/video/BV1jY411N7Rk/)约 1 分 37 秒可见湖对岸的教学楼，2 分 13 秒可见树下悬挂的木秋千。模型把[秋千](https://kernova-dev.github.io/snow-at-llu/?at=willow)安排在东岸，具体地点未能确认。[大学生活视频](https://www.bilibili.com/video/BV1jm4y1V7RQ/)和[校园访谈](https://www.bilibili.com/video/BV1s64y1Q7pM/)主要拍到室外。[快手运动会航拍检索](https://www.kuaishou.com/search/video?searchKey=吕梁学院教学楼)与[抖音备考视频](https://www.douyin.com/video/7720614841924559080)也未能确认弘信楼内的房号。未使用需验证的下载、只看到标题的笔记或登录后的内容。
+
+能辨认楼名、房号和陈设时，优先对照多张照片。不同年份的房间布置可能变化。下表区分了画面可见的细节与漫游里的推定部分。
+
+| 地点 | 公开参考 | 核对范围 |
+| --- | --- | --- |
+| 弘信楼西面 | [返校夜照](https://www.sina.cn/news/detail/5350977881768003.html) · [校方校园影像](https://llxyzs.llu.edu.cn/xiaoyuan.MP4) | 参照门楼四角校正高宽比、窗列和两侧玻璃墙。调整白车与树篱相对位置。门楼宽度、拍摄距离与层高是估值 |
+| 一层、301 | [门厅展板、弘毅楼五层屏幕](https://xxyxdjyc.llu.edu.cn/info/1091/16752.htm) · [301 和 304 的早期记录](https://jsjx.llu.edu.cn/info/1530/3741.htm) · [另一间机房](https://jsjx.llu.edu.cn/info/1536/6754.htm) | 参考展板、吊灯、桌凳和设备。多间机房见于同一报道，无法确定每张照片所属房间，未给无房号照片指定确切房号 |
+| 弘信楼 309 | [正面](https://xxyxdjyc.llu.edu.cn/info/1091/16952.htm) · [培训一](https://xxyxdjyc.llu.edu.cn/info/1091/16422.htm) · [培训二](https://xxyxdjyc.llu.edu.cn/info/1091/16342.htm) · [培训三](https://xxyxdjyc.llu.edu.cn/info/1091/16112.htm) · [培训四](https://xxyxdjyc.llu.edu.cn/info/1091/15932.htm) | 蓝地面、双面长桌、绿椅、讲台轮廓、蓝白六角顶与后排柜。侧廊、前后门和房间朝向根据可见线索补绘 |
+| 弘信楼 409 | [培训现场一](https://xxyxdjyc.llu.edu.cn/info/1091/17042.htm) · [培训现场二](https://xxyxdjyc.llu.edu.cn/info/1091/16452.htm) | 木条吊顶、线形六边灯、蓝帘、黑椅、红色鼠标垫及桌列。机房纵深与门位为推算 |
+| 弘博楼 | [校方位置图](https://www.llu.edu.cn/info/2031/19411.htm) · [A308](https://jzx.llu.edu.cn/info/1974/25353.htm) · [B 阶 103](https://hzjlb.llu.edu.cn/info/1361/5201.htm) · [B 阶 203](https://jjglx.llu.edu.cn/info/2045/8381.htm) · [B 211](https://zwx.llu.edu.cn/info/1261/25005.htm) | A 座楼名墙、教室窗列、活动桌、阶梯席、双幕和围桌。西连廊按外观推定为二、三层相通 |
+| 智慧教室 | [B 208、B 210](https://wlx.llu.edu.cn/info/2234/9915.htm) · [B 210](https://sxx.llu.edu.cn/info/1603/7588.htm) · [校方智慧教室介绍](https://xxyxdjyc.llu.edu.cn/jscg/zhjs.htm) | B 210 参照黄色墙板、两侧黑板、中央显示屏和移动桌椅。B 208 的分组桌型按同类教室推定 |
+| 弘毅楼外部与分区 | [C 区扫雪](https://kygcx.llu.edu.cn/info/1182/15594.htm) · [招聘会](https://www.llu.edu.cn/info/1191/71771.htm) · [区间阶梯教室](https://sxx.llu.edu.cn/info/1617/6598.htm) | 入口的格梁雨棚、斜撑、玻璃墙与白色百叶。三排楼之间设置两块阶梯教室，排布顺序、楼道及各室朝向未实测 |
+| 弘毅楼阶梯教室 | [1C-201 正面](https://jzx.llu.edu.cn/info/1974/23173.htm) · [讲堂另一面](https://kygcx.llu.edu.cn/info/1182/42144.htm) · [2C-201](https://kygcx.llu.edu.cn/info/1623/40794.htm) · [B 阶 204](https://wlx.llu.edu.cn/info/2390/13015.htm) · [1C-102](https://kygcx.llu.edu.cn/info/1453/36304.htm) · [2C-101](https://kygcx.llu.edu.cn/info/1623/36774.htm) · [1C-202](https://wlx.llu.edu.cn/info/2400/10455.htm) | 讲堂后墙题字、黑板、双屏、讲桌与座椅配色。座位数量和排距采用近似布局 |
+| 弘毅楼上层 | [1A-311](https://www.llu.edu.cn/info/1191/70161.htm) · [3B-308](https://kygcx.llu.edu.cn/info/1182/42214.htm) · [1A-404](https://sxx.llu.edu.cn/info/1624/5518.htm) · [3A-407](https://jsjx.llu.edu.cn/info/1538/10104.htm) · [407 另一角度](https://jsjx.llu.edu.cn/info/1538/10274.htm) | 会议室的桌布、活动室的围合布局、黑板及屏幕、靠墙陈列。展板文字和奖牌做了简化 |
+| 弘礼楼与弘智楼 | [门前及八层会场](https://hzjlb.llu.edu.cn/info/1361/3981.htm) · [113](https://www.llu.edu.cn/info/1191/75001.htm) · [113 另一视角](https://www.llu.edu.cn/info/1191/72071.htm) · [115](https://wlx.llu.edu.cn/info/2460/14015.htm) · [研讨实拍](https://jwc.llu.edu.cn/info/1949/14605.htm) · [弘智楼八层](https://xxyxdjyc.llu.edu.cn/info/1091/16922.htm) | 弘礼楼玻璃立面、首层两间会议室的吊顶与主席区，弘智楼八层的灯带、绿椅和窗帘。门厅至会议室的动线按照片补绘 |
+
 ### 建筑实机对照的取材
 
-[25 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)采用同一组视点、仰角、焦距和日暮中雪设置。拖动分隔线看模型变化，点“从这里漫游”进入当前机位。两侧都是本项目的三维画面，参考链接另列。部分旧版位置与新版建筑边界不同。
+[37 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。31 组室外画面用相同机位，包含 1 组夜色对照。6 组教学楼内的画面按同一房间对照，视点随桌列和门位调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
 
 | 区域 | 公开影像和资料 | 可对照的部分 |
 | --- | --- | --- |
