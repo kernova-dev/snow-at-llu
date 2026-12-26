@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f3ef">
+<title>校园建筑对照 · 雪落吕院</title>
+<meta name="description" content="在相同的机位、天色和雪量下查看吕梁学院三维校园更新前后的变化。拖动分隔线，或直接在这里开始漫游。">
+<meta property="og:image" content="https://kernova-dev.github.io/snow-at-llu/media/view-hongbo-now-0c7368b081e1.webp"><link rel="canonical" href="https://kernova-dev.github.io/snow-at-llu/buildings.html"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{--red:#9e372b;--ink:#172a39;--dim:#566575;--line:#d3d5d4;--paper:#f7f6f2;--pad:clamp(16px,4vw,76px);color-scheme:light}
+*{box-sizing:border-box}
+body{color:var(--ink);background:var(--paper);font-family:"PingFang SC","Microsoft YaHei",sans-serif;margin:0;font-size:15px;-webkit-font-smoothing:antialiased}
+body,select,button{letter-spacing:.012em}
+button,select{font:inherit;cursor:pointer;background:none;color:inherit;padding:0;border:0}
+a{color:inherit;text-decoration:none}
+a:hover,button:hover{color:var(--red)}
+button,a,input,select{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #347499;outline-offset:3px}
+header,main{width:min(100%,1680px);margin:auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
+header,.brand,nav,.actions,.browse,.menu,.meta,.credit,.tag,#grab,footer{display:flex;align-items:center}
+header{justify-content:space-between;height:clamp(62px,9vh,88px)}
+.brand{gap:12px}
+.brand svg{width:26px;height:26px;color:var(--red)}
+.brand b{font:700 22px/1 STKaiti,KaiTi,serif;letter-spacing:.13em}
+.brand span{border-left:1px solid #bac0c2;padding-left:15px;font-size:14px;letter-spacing:.14em}
+nav{gap:24px;font-size:14px}
+nav a:first-child{color:var(--dim)}
+nav a:last-child{font-weight:600}
+.sheet{border-block:1px solid var(--line);padding:clamp(18px,3vh,38px) 0;display:grid;grid-template-columns:minmax(0,1fr) clamp(287px,23vw,354px);align-items:center;gap:clamp(25px,3vw,52px)}
+#view{--split:30%;touch-action:pan-y;cursor:ew-resize;position:relative;isolation:isolate;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(120deg,#263850,#7190aa);margin:0;border-radius:4px;box-shadow:0 8px 24px #10233413}
+#view img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none}
+#old{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#split{position:absolute;width:100%;height:100%;opacity:0;inset:0;margin:0;pointer-events:none;z-index:3}
+#cut{position:absolute;left:var(--split);top:0;bottom:0;transform:translateX(-50%);width:2px;background:#fff;box-shadow:0 0 9px #05193094;pointer-events:none}
+#grab{position:absolute;top:50%;left:50%;width:43px;height:43px;transform:translate(-50%,-50%);border-radius:50%;justify-content:center;background:#fff;color:var(--ink);box-shadow:0 2px 13px #09142a6b}
+#split:focus-visible~#cut #grab{outline:3px solid #82ccff;outline-offset:4px}
+.tag{position:absolute;top:17px;font-size:13px;background:#0b2131c4;border:1px solid #ffffff6e;color:white;border-radius:3px;padding:5px 10px;letter-spacing:.08em;pointer-events:none;transition:opacity .14s}
+.prior{left:17px}.current{right:17px}
+#note{position:absolute;left:50%;top:50%;z-index:5;font-size:13px;color:white;background:#0e1e2cda;padding:10px 15px;transform:translate(-50%,-50%);border-radius:6px;pointer-events:none;white-space:nowrap}
+#note button{color:#fff;text-decoration:underline;pointer-events:auto}
+#note[hidden]{display:none}
+aside{display:flex;min-width:0;flex-direction:column;align-self:stretch;justify-content:center}
+.browse{justify-content:space-between;gap:6px}
+.menu{position:relative;min-width:0;gap:6px;padding:7px 2px 7px 0}
+.menu select{position:absolute;inset:0;opacity:0;width:100%}
+.menu:focus-within{outline:2px solid #226c90;outline-offset:2px}
+.meta{gap:9px;font-size:13px;color:var(--dim);white-space:nowrap}
+#counter{color:var(--red);font:600 16px/1.2 Georgia,serif;letter-spacing:.05em}
+.menu svg{height:15px;width:15px}
+.pages{flex-shrink:0;display:flex;align-items:center;gap:7px}
+.pages button{width:38px;height:38px;border-radius:50%;border:1px solid #c3c9ca;display:grid;place-items:center}
+.pages button:hover{background:white;border-color:var(--red)}
+h1{font:700 clamp(29px,2.45vw,43px)/1.23 "Songti SC",SimSun,serif;letter-spacing:.032em;margin:clamp(18px,3.4vh,41px) 0 0;text-wrap:balance}
+#caption{font-size:clamp(14px,1.06vw,17px);line-height:1.83;margin:13px 0 0;color:#485766;min-height:5.49em}
+.actions{gap:14px;margin:clamp(20px,3.3vh,44px) 0;flex-wrap:wrap}
+#open{border-radius:5px;display:inline-flex;align-items:center;gap:14px;background:var(--red);color:#fff;font-weight:600;font-size:15px;padding:14px 19px;min-height:44px}
+#open:hover{background:#7b271e}
+#walk{padding:9px 1px;border-bottom:1px solid #a3abae;font-size:14px}
+.credit{font-size:12px;gap:5px 12px;line-height:1.8;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:15px;color:var(--dim)}
+.credit a{font-size:13px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#a8aeb2}
+.tools{display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:.06em;padding:17px 0;color:var(--dim);gap:6px 12px;flex-wrap:wrap}
+.tools span{display:flex;align-items:center;gap:6px}
+.tools button{line-height:24px}
+#strip{display:flex;overflow-x:auto;gap:13px;scroll-snap-type:x proximity;scroll-padding:3px;padding:3px 2px 10px;scrollbar-width:thin;scrollbar-color:#a2a7a9 transparent}
+#strip button{flex:0 0 clamp(124px,10.42vw,177px);scroll-snap-align:start;font-size:13px;position:relative;text-align:left;padding:0 0 6px;white-space:normal}
+#strip img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;border-radius:3px;background:#ccd2d7;margin-bottom:9px}
+#strip button[aria-current=true]{color:var(--red);font-weight:bold}
+#strip button[aria-current=true] img{outline:2px solid var(--red);outline-offset:2px}
+#strip i{position:absolute;top:4px;left:5px;font:normal 12px/1.2 Georgia,serif;color:white;text-shadow:0 1px 4px black}
+footer{justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:18px 0 max(22px,env(safe-area-inset-bottom));margin-top:16px;color:var(--dim);font-size:12px;line-height:1.7}
+footer a{flex-shrink:0}
+@media(max-width:1000px) and (min-height:601px),(max-width:705px) and (orientation:portrait){
+  .sheet{grid-template-columns:1fr;gap:16px}
+  aside{display:grid;grid-template-columns:1fr auto;gap:0 15px}
+  h1{grid-column:1/2;grid-row:2}
+  #caption{grid-column:1/-1;min-height:0}
+  .actions{grid-column:1/-1;margin:17px 0 13px}
+  .credit{grid-column:1/-1;padding-top:9px}
+  .browse{grid-column:1/-1}
+  h1{margin:8px 0 0}
+}
+@media(max-width:705px){
+  :root{--pad:15px}
+  header{height:58px}
+  .brand{gap:7px}.brand b{font-size:19px}.brand svg{width:21px}
+  .brand span{padding-left:9px;font-size:12px;letter-spacing:.02em}
+  nav{font-size:12px}nav a:first-child{display:none}
+  .tag{font-size:11px;top:8px;padding:3px 6px}
+  .prior{left:8px}.current{right:8px}
+  #grab{width:36px;height:36px}
+  .tools{padding:12px 0;font-size:12px;letter-spacing:0}
+  #strip button{flex-basis:120px}
+  footer{display:block}
+  footer a{display:inline-block;margin-top:10px}
+}
+@media(orientation:portrait) and (max-width:705px){
+  .sheet{padding:0 0 12px;border-top:0}
+  #view{margin-inline:calc(-1 * var(--pad));border-radius:0}
+  .credit{column-gap:9px}
+  #caption{margin-top:8px;font-size:14px;line-height:1.73}
+  .actions{gap:11px}
+  .actions a{white-space:nowrap}
+  #open{padding:11px 15px;font-size:14px;gap:10px}
+  #walk{font-size:13px}
+  .tools .wide-only{display:none}
+}
+@media(orientation:landscape) and (max-height:600px){
+  :root{--pad:16px}
+  .brand svg{width:18px;height:18px}
+  header{height:42px}.brand b{font-size:18px}.brand span,nav{font-size:12px}
+  .sheet{grid-template-columns:minmax(0,1fr) clamp(200px,30vw,297px);gap:15px;padding:11px 0}
+  #view{max-height:calc(100dvh - 72px);max-width:100%;justify-self:center;width:auto;height:auto;min-width:min(100%,calc((100dvh - 72px)*1.7778))}
+  h1{font-size:clamp(20px,3vw,26px);margin-top:9px}
+  #caption{font-size:12px;line-height:1.53;min-height:0;margin-top:6px}
+  .actions{margin:10px 0;gap:10px}
+  #open{padding:7px 10px;min-height:37px;font-size:13px;gap:7px}
+  #walk{font-size:12px;padding:6px 0}
+  .meta,#counter{font-size:12px;gap:6px}
+  .menu{gap:2px}
+  .pages{gap:3px}.pages button{width:33px;height:33px}
+  .credit{padding-top:7px;font-size:11px;gap:4px 9px}
+  .credit span,.tools .wide-only{display:none}
+  .credit a{font-size:11px}
+  .tools{padding:8px 0;font-size:12px}
+}
+@media(max-width:360px){.brand svg{display:none}.tools{font-size:11px}.actions{gap:9px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><svg viewBox="0 0 30 30" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><path id="arm" d="M15 1.8v26.4M11 4l4 4 4-4M11 26l4-4 4 4"/><use href="#arm" transform="rotate(60 15 15)"/><use href="#arm" transform="rotate(120 15 15)"/></g></svg><b>雪落吕院</b><span>校园建筑对照</span></a>
+  <nav><a href="gallery.html">楼内实机画册</a><a href="./">从南门出发 ↗</a></nav>
+</header>
+<main>
+  <div class="sheet">
+    <figure id="view" aria-label="同机位两版实机图，可拖动比较">
+      <img id="now" alt="新版模型"><img id="old" alt="旧版模型">
+      <span class="tag prior">旧版</span><span class="tag current">新版</span>
+      <input type="range" min="0" max="100" value="30" id="split" aria-label="旧版画面所占比例" aria-describedby="hint">
+      <div id="cut"><span id="grab"><svg width="26" height="23" fill="none" viewBox="0 0 26 23" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 6 3 11.5 8 17M18 6l5 5.5-5 5.5"/></svg></span></div>
+      <span id="note" role="status">正在载入同机位画面</span>
+    </figure>
+    <aside>
+      <div class="browse">
+        <label class="menu">
+          <span class="meta"><b id="counter"></b><span id="area"></span></span>
+          <svg width="15" height="15" fill="none" viewBox="0 0 16 16" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" d="M3 6l5 5 5-5"/></svg>
+          <select id="choose" aria-label="选择地点"></select>
+        </label>
+        <div class="pages">
+          <button id="prev" aria-label="上一处"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button id="next" aria-label="下一处"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <h1 id="title" aria-live="polite">校园建筑对照</h1>
+      <p id="caption"></p>
+      <div class="actions"><a id="open" href="./"><span>从这里漫游</span><span aria-hidden="true">→</span></a><a id="walk" href="./"></a></div>
+      <div class="credit"><span>参考</span><a id="ref1" target="_blank" rel="noreferrer"></a><a id="ref2" target="_blank" rel="noreferrer"></a></div>
+    </aside>
+  </div>
+  <div class="tools"><span id="hint">↔ 拖动分隔线，对比新旧模型</span><span class="wide-only">日暮 · 中雪　/　同机位实机画面</span><button id="only" aria-pressed="false">只看新版</button></div>
+  <div id="strip" role="group" aria-label="各机位缩略图"></div>
+  <footer><span>画面由非官方三维漫游实时渲染。楼距、层高和室内布局按公开影像估算，未做现场测绘。</span><a href="gallery.html">打开楼内实机画册　↗</a></footer>
+</main>
+<noscript>请启用 JavaScript 查看新旧实机画面。</noscript>
+<script>
+const {root,app,items}={"root":"media/","app":"./","items":[{"id":"hongbo","title":"弘博楼 A 座","area":"教学区","caption":"白色楼名墙两侧分别是窄竖窗与成组的大窗。往东走，入口前还有一片通高玻璃。","refs":[["建筑系雪景","https://jzx.llu.edu.cn/info/1974/18902.htm"],["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"]],"inside":"classroom","enter":"A 座教室","old":"view-hongbo-old-9202b688fa24.webp","now":"view-hongbo-now-0c7368b081e1.webp","tile":"view-hongbo-tile-de5b41ff6128.webp"},{"id":"hongbo-east","title":"弘博楼连廊","area":"教学区","caption":"A、B 两座错开布置，架空连廊下留出院落通道。两侧走廊的开窗方式也各有区别。","refs":[["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"],["校方历年建设照片","https://xcb.llu.edu.cn/info/1027/1352.htm"]],"inside":"lecture","enter":"阶梯教室","old":"view-hongbo-east-old-3787f972590c.webp","now":"view-hongbo-east-now-83dcac0c948a.webp","tile":"view-hongbo-east-tile-18f66b6f101a.webp"},{"id":"hongbo-door","title":"弘博楼冬季门帘","area":"教学区","caption":"小方窗嵌在分片的厚帘上。走近时门帘向两侧让开，里面是玻璃门和一楼门厅。","refs":[["后勤冬季门帘","https://hqc.llu.edu.cn/info/1696/7141.htm"],["建筑系雪景","https://jzx.llu.edu.cn/info/1974/18902.htm"]],"inside":"walk-bo-a","enter":"楼内走廊","old":"view-hongbo-door-old-b09b1f7a77d6.webp","now":"view-hongbo-door-now-40a9957d19f7.webp","tile":"view-hongbo-door-tile-355bf01a7a9d.webp"},{"id":"hongxin-front","title":"弘信楼西面","area":"教学区","caption":"抬头看门楼上按 2、3、3、2 排列的四组窗。左边玻璃上有蓝色门牌，穿过花箱之间的通道就能到南北两厅。","refs":[["返校实拍","https://www.sina.cn/news/detail/5350977881768003.html"],["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"]],"inside":"xin309","enter":"走到 309","old":"view-hongxin-front-old-373f716e874a.webp","now":"view-hongxin-front-now-0561aaf398f5.webp","tile":"view-hongxin-front-tile-34857ff29639.webp"},{"id":"hongyi-court","title":"弘毅楼群","area":"大明湖两岸","caption":"从北边看三排楼错开的位置。石色端墙伸出屋顶，白色窗格外是一对并行的树池。","refs":[["校方冬景","https://xxyxdjyc.llu.edu.cn/info/1271/3971.htm"],["物理系校园航拍","https://wlx.llu.edu.cn/info/2234/4444.htm"]],"inside":"yi-lecture","enter":"1C101 教室","old":"view-hongyi-court-old-9f62c1f3c779.webp","now":"view-hongyi-court-now-faee291c1d01.webp","tile":"view-hongyi-court-tile-90ebef1af1a1.webp"},{"id":"hongyi","title":"弘毅楼入口","area":"大明湖两岸","caption":"面向庭院的四层白窗带在深色转角处收住，顶层另有一排小窗。中排入口可以进楼。","refs":[["校方冬景","https://xxyxdjyc.llu.edu.cn/info/1271/3971.htm"],["后勤冬季门帘","https://hqc.llu.edu.cn/info/1696/7141.htm"]],"inside":"yi404","enter":"1A404 教室","old":"view-hongyi-old-c53aa05f94f6.webp","now":"view-hongyi-now-ffb8d573564e.webp","tile":"view-hongyi-tile-4808edb98e3d.webp"},{"id":"hongyuan-roof","title":"弘远楼群","area":"大明湖两岸","caption":"三排实验楼朝湖岸错开，连廊在两处转折。沿屋面格栅向右看，可以看到转角的玻璃楼梯间。","refs":[["校园实景图集","https://www.chinaschool.com.cn/i_region/i_4_shanxi/a_17/2024/school-2024.html"],["物理系校园航拍","https://wlx.llu.edu.cn/info/2234/4444.htm"]],"inside":"model-room","enter":"模型制作室","old":"view-hongyuan-roof-old-74cef366cdb7.webp","now":"view-hongyuan-roof-now-6141e0ef24ab.webp","tile":"view-hongyuan-roof-tile-8aff1b9a3efb.webp"},{"id":"west-roof","title":"图书馆西侧环廊","area":"大明湖两岸","caption":"白色环梁下是通透的柱廊。中央屋顶朝后退，四面斜坡在高处合拢。建筑名称暂按位置标注。","refs":[["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"],["物理系校园航拍","https://wlx.llu.edu.cn/info/2234/4444.htm"]],"inside":"rotunda","enter":"下到柱廊旁","old":"view-west-roof-old-484a48f707a8.webp","now":"view-west-roof-now-6b3ff2f092be.webp","tile":"view-west-roof-tile-54a8ef4d59f8.webp"},{"id":"arts","title":"艺术楼入口","area":"艺术区","caption":"两根银色圆柱支起弧梁，门厅退到里面。入口上方有三道青绿色横带，西翼是弧形的琴房。","refs":[["艺术系校园照片","https://ysx.llu.edu.cn/info/1288/1738.htm"],["校园实景图集","https://www.chinaschool.com.cn/i_region/i_4_shanxi/a_17/2024/school-2024.html"]],"inside":"art-court","enter":"走进中庭","old":"view-arts-old-75c4b0b1879d.webp","now":"view-arts-now-0d22045c8300.webp","tile":"view-arts-tile-571bfe0d6eb0.webp"},{"id":"arts-roof","title":"艺术楼琴房外侧","area":"艺术区","caption":"靠近西侧能看到独立竖窗和退后的圆形采光顶。连接琴房、画室的曲廊与中庭在同一排。","refs":[["艺术系校园照片","https://ysx.llu.edu.cn/info/1288/1738.htm"],["物理系校园航拍","https://wlx.llu.edu.cn/info/2234/4444.htm"]],"inside":"piano","enter":"琴房","old":"view-arts-roof-old-95f435d0ed21.webp","now":"view-arts-roof-now-0f33cf830768.webp","tile":"view-arts-roof-tile-ff8812dbf5fa.webp"},{"id":"hongzhi","title":"弘智楼","area":"东门广场","caption":"八层高的竖窗之间是浅色石材，底部的主入口从立面向里退。北侧楼内开放报告厅与会议室。","refs":[["基建部项目图一","https://jjc.llu.edu.cn/info/1040/1388.htm"],["基建部项目图二","https://jjc.llu.edu.cn/info/1040/1389.htm"]],"inside":"auditorium","enter":"报告厅","old":"view-hongzhi-old-7e6c442ac83c.webp","now":"view-hongzhi-now-5c3f964702e2.webp","tile":"view-hongzhi-tile-287bb414f941.webp"},{"id":"hongzhi-roof","title":"弘智楼天井","area":"东门广场","caption":"白色梁架围着露天中庭，连廊从楼体内侧通过。影像能看到屋顶轮廓，梁距为估算。","refs":[["物理系校园航拍","https://wlx.llu.edu.cn/info/2234/4444.htm"],["基建部项目图一","https://jjc.llu.edu.cn/info/1040/1388.htm"]],"inside":"conference","enter":"八层会议室","old":"view-hongzhi-roof-old-0b5027b017d7.webp","now":"view-hongzhi-roof-now-d8ab9fbada20.webp","tile":"view-hongzhi-roof-tile-58cca36c75ea.webp"},{"id":"hongli","title":"弘礼楼","area":"东门广场","caption":"沿广场看南侧楼，竖向石框延续到转角。局部腰窗与双层门廊在下方错开。","refs":[["基建部项目图二","https://jjc.llu.edu.cn/info/1040/1389.htm"],["基建部项目图一","https://jjc.llu.edu.cn/info/1040/1388.htm"]],"inside":"li519","enter":"519 研讨室","old":"view-hongli-old-f1354ee55b3b.webp","now":"view-hongli-now-6c59ef8cf8b7.webp","tile":"view-hongli-tile-80823d0c0e91.webp"},{"id":"gym","title":"文体馆","area":"北区场馆","caption":"入口上方是竖向窗列，侧墙两排高窗对应泳池大厅。进馆可走到按 50 米 × 21 米建模的八道标准池边。","refs":[["体育系场馆实拍","https://tyx.llu.edu.cn/info/1560/9333.htm"],["校方游泳比赛","https://www.llu.edu.cn/info/1191/75271.htm"]],"inside":"pool-deck","enter":"走到泳池边","old":"view-gym-old-a2dc4df62e4e.webp","now":"view-gym-now-ca972bcd82a7.webp","tile":"view-gym-tile-1d61a720d02b.webp"},{"id":"wentao","title":"文韬苑","area":"学生公寓","caption":"北篮球场后方的白色竖肋在底层上方挑出。开放一个浅青色六人间样板单元，不对应具体房号。","refs":[["校方公寓外景","https://wzb.llu.edu.cn/info/1135/2561.htm"],["三处宿舍图文","https://www.dxsbb.com/news/16286.html"]],"inside":"tao-room","enter":"宿舍样间","old":"view-wentao-old-397c55338cd3.webp","now":"view-wentao-now-c19b2e8fcd5c.webp","tile":"view-wentao-tile-bc4323c3fa5a.webp"},{"id":"wenhua-west","title":"文华苑西排","area":"学生公寓","caption":"从西面看红色山墙、浅色竖条和楼梯间小窗。东边隔着道路，浅灰色的楼群是另一种外观。","refs":[["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"],["艺术系校园照片","https://ysx.llu.edu.cn/info/1288/1738.htm"]],"inside":"hall-hua","enter":"公寓走廊","old":"view-wenhua-west-old-96b3a8f4e78a.webp","now":"view-wenhua-west-now-573db6a6ee39.webp","tile":"view-wenhua-west-tile-d3d7cfe94bed.webp"},{"id":"wenhua","title":"文华苑东排","area":"学生公寓","caption":"封闭阳台略微凸出，竖框沿分户处落下。入口两边留出了比中段阳台更窄的方窗。","refs":[["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"],["艺术系公寓照片","https://ysx.llu.edu.cn/info/1288/1769.htm"]],"inside":"dorm","enter":"方窗六人间","old":"view-wenhua-old-655e750d2de7.webp","now":"view-wenhua-now-914a0de92915.webp","tile":"view-wenhua-tile-6ce0d8212137.webp"},{"id":"wenhua-roof","title":"北区公寓楼群","area":"学生公寓","caption":"东侧是四排并列的浅灰楼，西侧是两排较长的红色楼。南面是通往两座食堂的路。","refs":[["校方楼宇位置图","https://www.llu.edu.cn/info/2031/19411.htm"],["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"]],"inside":"wenhua","enter":"去文华苑楼下","old":"view-wenhua-roof-old-67b5c2b08ff4.webp","now":"view-wenhua-roof-now-f9074d255fb0.webp","tile":"view-wenhua-roof-tile-e038e4faa2ab.webp"},{"id":"wenda","title":"文达苑","area":"学生公寓","caption":"南区公寓换成暖红色墙面，拱形窗洞嵌进阳台。沿中间小路可以走到羽毛球场。","refs":[["艺术系公寓照片","https://ysx.llu.edu.cn/info/1288/1769.htm"],["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"]],"inside":"wenda-room","enter":"拱窗六人间","old":"view-wenda-old-59ef218a0a25.webp","now":"view-wenda-now-b3f55d503be9.webp","tile":"view-wenda-tile-3f756a4f4197.webp"},{"id":"wenda-court","title":"文达苑羽毛球场","area":"学生公寓","caption":"从两排楼之间向北看，低一层的连接楼收住了院落。羽毛球场两侧留有步道。","refs":[["校方楼宇位置图","https://www.llu.edu.cn/info/2031/19411.htm"],["物理系校园航拍","https://wlx.llu.edu.cn/info/2234/4444.htm"]],"inside":"arch","enter":"阳台回望","old":"view-wenda-court-old-b51a14081279.webp","now":"view-wenda-court-now-2aef33b03e82.webp","tile":"view-wenda-court-tile-006b5d3533b0.webp"},{"id":"yiding-corner","title":"怡丁轩餐厅","area":"食堂与街角","caption":"从路口看两面楼名、二层玻璃窗和外侧钢梯。朝内院方向走，能从正门进入餐厅。","refs":[["后勤餐厅图文","https://hqc.llu.edu.cn/info/1697/6691.htm"],["后勤实地照片","https://hqc.llu.edu.cn/info/1696/6831.htm"]],"inside":"canteen","enter":"一层餐厅","old":"view-yiding-corner-old-cac0bc6de3a9.webp","now":"view-yiding-corner-now-4934e85d2b92.webp","tile":"view-yiding-corner-tile-86fb866d7ed2.webp"},{"id":"market","title":"凤凰餐厅东侧","area":"食堂与街角","caption":"沿转盘看斜向店面、楼梯和高挑的端部门廊。屋顶用近照中的四个字，中间的圆形标记做了简化。","refs":[["暑期校园实拍","https://hqc.llu.edu.cn/info/1710/7471.htm"],["招生网校园影像","https://llxyzs.llu.edu.cn/xiaoyuan.MP4"]],"inside":"noodles","enter":"一层窗口","old":"view-market-old-7306d2aac523.webp","now":"view-market-now-50290adc9213.webp","tile":"view-market-tile-ba6b516e624c.webp"},{"id":"phoenix-island","title":"东北转盘","area":"食堂与街角","caption":"转盘花坛里的低矮红色飘带向两端起伏。绕过花坛向西，凤凰餐厅南侧有连续的取餐窗口。","refs":[["暑期校园实拍","https://hqc.llu.edu.cn/info/1710/7471.htm"],["后勤现场记录","https://hqc.llu.edu.cn/info/1696/7291.htm"]],"inside":"feng-upstairs","enter":"楼上就餐区","old":"view-phoenix-island-old-63cb9832301e.webp","now":"view-phoenix-island-now-96832d0fece7.webp","tile":"view-phoenix-island-tile-c62e0719198d.webp"},{"id":"admin","title":"行政办公楼","area":"南门两侧","caption":"校名石东侧的楼分为六层，前方有弧形车廊和玻璃门厅。开放室外步道，可以沿车廊下穿行。","refs":[["校方历年建设照片","https://xcb.llu.edu.cn/info/1027/1352.htm"],["中国教育在线","https://gaokao.eol.cn/jiazhang/zhukao/202306/t20230607_2432721.shtml"]],"inside":"stone","enter":"回到校名石","old":"view-admin-old-cd096b7a6f4c.webp","now":"view-admin-now-3e9b41eb5e87.webp","tile":"view-admin-tile-f71c019a69d4.webp"},{"id":"southwest","title":"西南生活区","area":"南门两侧","caption":"从校名石西侧看屋顶绿色招牌和退后的底层店铺。沿楼边小路可以绕到后排楼房之间。","refs":[["返校实拍","https://www.sina.cn/news/detail/5350977881768003.html"],["后勤实地照片","https://hqc.llu.edu.cn/info/1696/6831.htm"]],"inside":"gate","enter":"回到南门","old":"view-southwest-old-0803f45001cc.webp","now":"view-southwest-now-812a57cf3345.webp","tile":"view-southwest-tile-a13c5a28cf33.webp"}]}
+const $=q=>document.querySelector(q)
+const view=$('#view'),split=$('#split'),note=$('#note'),choose=$('#choose'),rail=$('#strip')
+let index=-1,version=0,drag=false
+const pad=i=>String(i+1).padStart(2,'0')
+const reduced=matchMedia('(prefers-reduced-motion:reduce)')
+const ref=(el,[name,url])=>{el.textContent=name+' ↗';el.href=url}
+function move(value){
+  value=Math.min(100,Math.max(0,Math.round(value)))
+  view.style.setProperty('--split',value+'%')
+  split.value=value
+  split.setAttribute('aria-valuetext','旧版 '+value+'%，新版 '+(100-value)+'%')
+  $('#cut').style.opacity=value>0&&value<100?'1':'0'
+  $('.prior').style.opacity=value>16?'1':'0'
+  $('.current').style.opacity=value<84?'1':'0'
+  $('#only').setAttribute('aria-pressed',String(value===0))
+  $('#only').textContent=value===0?'恢复对照':'只看新版'
+}
+function adjust(e){
+  const b=view.getBoundingClientRect()
+  move(100*(e.clientX-b.left)/b.width)
+}
+split.oninput=()=>move(+split.value)
+view.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0||e.target.closest('#note'))return
+  e.preventDefault()
+  drag=true
+  view.setPointerCapture(e.pointerId)
+  split.focus({preventScroll:true})
+  adjust(e)
+}
+view.onpointermove=e=>{if(drag&&e.isPrimary)adjust(e)}
+view.onpointerup=e=>{if(drag&&e.isPrimary)adjust(e);drag=false}
+view.onpointercancel=()=>{drag=false}
+view.onlostpointercapture=()=>{drag=false}
+$('#only').onclick=()=>move(+split.value===0?30:0)
+function photo(path,alt){
+  const im=new Image()
+  im.alt=alt
+  im.src=root+path
+  return im.decode().then(()=>im)
+}
+async function show(i,update=true){
+  const token=++version
+  index=(i+items.length)%items.length
+  const d=items[index]
+  choose.value=String(index)
+  $('#title').textContent=d.title
+  $('#area').textContent=d.area
+  $('#caption').textContent=d.caption
+  $('#counter').textContent=pad(index)+' / '+items.length
+  document.title=d.title+' · 雪落吕院建筑对照'
+  $('#walk').textContent=d.enter+' ↗'
+  $('#walk').href=app+'?at='+d.inside+(d.enter.startsWith('走到')?'&walk=1':'')
+  $('#open').href=app+'?at='+d.id
+  ref($('#ref1'),d.refs[0])
+  ref($('#ref2'),d.refs[1])
+  if(update)history.replaceState(null,'','#'+d.id)
+  for(const [j,b] of Array.from(rail.children).entries())b.setAttribute('aria-current',String(j===index))
+  const el=rail.children[index]
+  rail.scrollTo({left:rail.scrollLeft+el.getBoundingClientRect().left-rail.getBoundingClientRect().left+(el.offsetWidth-rail.clientWidth)/2,behavior:reduced.matches||!update?'instant':'smooth'})
+  note.hidden=false
+  note.textContent='正在载入同机位画面'
+  view.setAttribute('aria-busy','true')
+  for(const im of view.querySelectorAll('img'))im.hidden=true
+  try{
+    const [old,now]=await Promise.all([photo(d.old,d.title+' · 旧版模型'),photo(d.now,d.title+' · 新版模型')])
+    if(token!==version)return
+    old.id='old';now.id='now'
+    $('#old').replaceWith(old);$('#now').replaceWith(now)
+    note.hidden=true
+  }catch(e){
+    if(token!==version)return
+    const retry=document.createElement('button')
+    retry.textContent='重新载入'
+    retry.onclick=()=>show(index)
+    note.textContent='画面未载入　'
+    note.appendChild(retry)
+  }finally{if(token===version)view.setAttribute('aria-busy','false')}
+}
+for(const [i,d] of items.entries()){
+  const option=new Option(pad(i)+'　'+d.title,i)
+  choose.add(option)
+  const b=document.createElement('button')
+  b.type='button'
+  const im=document.createElement('img')
+  im.alt=''
+  im.width=320;im.height=180
+  im.loading='lazy';im.decoding='async'
+  im.src=root+d.tile
+  const tag=document.createElement('i')
+  tag.textContent=pad(i);tag.setAttribute('aria-hidden','true')
+  b.append(im,tag,document.createTextNode(d.title))
+  b.onclick=()=>show(i)
+  rail.appendChild(b)
+}
+$('#prev').onclick=()=>show(index-1)
+$('#next').onclick=()=>show(index+1)
+choose.onchange=()=>show(+choose.value)
+document.addEventListener('keydown',e=>{
+  if(e.metaKey||e.altKey||e.ctrlKey||e.target===choose||e.target===split)return
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault()
+    show(index+(e.key==='ArrowLeft'?-1:1))
+  }
+})
+function readHash(){show(Math.max(0,items.findIndex(t=>t.id===location.hash.slice(1))),false)}
+addEventListener('hashchange',readHash)
+move(30);readHash()
+</script>
+</body>
+</html>
