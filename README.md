@@ -1,6 +1,6 @@
 # 雪落吕院
 
-[打开吕梁学院雪景漫游](https://kernova-dev.github.io/snow-at-llu/) · [40 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 99 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 73 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+[打开吕梁学院雪景漫游](https://kernova-dev.github.io/snow-at-llu/) · [40 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 73 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
 
 在实机画册中拖动分隔线比较弘信楼的两版外观。点一张图放大，然后选“进入场景”或“手机扫码”，即可从图中的位置开始逛。也可以用手机扫[楼前进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-walk.png)或[晋绥广场进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-jinsui-walk.png)。
 
@@ -10,6 +10,7 @@
 
 | 从玻璃门外开始 | 沿途能看到的场景 |
 | --- | --- |
+| [南厅 → 204 门外](https://kernova-dev.github.io/snow-at-llu/?at=door-xin-s&to=xin204) | 上二层，沿走廊经过 201 和 202，在 209 前左转，经过 203 到 204 门口 |
 | [南厅 → 309](https://kernova-dev.github.io/snow-at-llu/?at=door-xin-s&to=xin309) | 上两层，在半层高窗前折返。沿窗边的长凳走到横廊，左转，再从侧廊进机房 |
 | [北厅 → 301](https://kernova-dev.github.io/snow-at-llu/?at=door-xin-n&to=xin301) | 经过一层展板，从三层前厅走进带有白色梁柱和木凳的老机房 |
 | [北厅 → 五层微格教室](https://kernova-dev.github.io/snow-at-llu/?at=door-xin-n&to=xin-micro-n) | 上至门楼高窗旁，进入教室看分块黑板、连排桌椅和后墙观察窗 |
@@ -54,7 +55,7 @@
 | 运动 | [从馆外走到池边](https://kernova-dev.github.io/snow-at-llu/?at=pool-deck&walk=1) · [标准泳池](https://kernova-dev.github.io/snow-at-llu/?at=pool-deck) · [出发台](https://kernova-dev.github.io/snow-at-llu/?at=pool-start) · [浅水区](https://kernova-dev.github.io/snow-at-llu/?at=pool-play) |
 | 餐厅 | [怡丁轩一楼新宇](https://kernova-dev.github.io/snow-at-llu/?at=canteen) · [二楼乐味](https://kernova-dev.github.io/snow-at-llu/?at=lewei) · [凤凰餐厅小笼蒸面](https://kernova-dev.github.io/snow-at-llu/?at=noodles) · [凤凰餐厅二楼](https://kernova-dev.github.io/snow-at-llu/?at=feng-upstairs) |
 
-楼内菜单有 15 组、221 个取景点，其中 68 个在弘信楼，同一间教室可能有多个视角。图书馆二楼门厅另列。只开放有代表性的空间。没有公开平面图的区域按照片和建筑外形估算，不能由模型推断真实寝室、楼梯或教室所在位置。
+楼内菜单有 15 组、222 个取景点，其中 69 个在弘信楼，同一间教室可能有多个视角。图书馆二楼门厅另列。只开放有代表性的空间。没有公开平面图的区域按照片和建筑外形估算，不能由模型推断真实寝室、楼梯或教室所在位置。
 
 ## 逛校园
 
@@ -115,7 +116,7 @@
 | 区域 | 公开依据 | 漫游中的处理 |
 | --- | --- | --- |
 | 一层 | [信息中心办公室位于一层北侧](https://xxyxdjyc.llu.edu.cn/info/1091/16732.htm) · [大厅布展](https://xxyxdjyc.llu.edu.cn/info/1091/16752.htm) · [财务部办公楼层](https://caiwu.llu.edu.cn/bmsz.htm) | 北厅设信息中心和靠墙的四块展板。展板内容重绘。财务服务区安排在南厅，具体厅位和接待桌均为推测 |
-| 二层 | [201 宣讲地点](https://kygcx.llu.edu.cn/info/1613/34834.htm) · [202 历史办公地点](https://zwx.llu.edu.cn/info/1012/20985.htm) · [203 活动记录](https://pjb.llu.edu.cn/__local/0/D3/DF/AB981CA68CCEB2B881701D1F21D_A302FB0C_BB78BB.pdf#page=18) · [206 门牌记录](https://pjb.llu.edu.cn/__local/6/EC/31/E6CD96AEF138C49A3BE6EAB6CEE_298113C5_DB143.pdf#page=49) | 201 和 203 按历史用途布置。202、206 只显示门口。相邻关系没有图纸佐证 |
+| 二层 | [201 宣讲地点](https://kygcx.llu.edu.cn/info/1613/34834.htm) · [202 历史办公地点](https://zwx.llu.edu.cn/info/1012/20985.htm) · [203 活动记录](https://pjb.llu.edu.cn/__local/0/D3/DF/AB981CA68CCEB2B881701D1F21D_A302FB0C_BB78BB.pdf#page=18) · [204 办公记录](https://wlx.llu.edu.cn/__local/2/62/4B/A3DE080B6B06CE1A9B31134745A_5E2D77A0_11B233.pdf#page=48) · [206 门牌记录](https://pjb.llu.edu.cn/__local/6/EC/31/E6CD96AEF138C49A3BE6EAB6CEE_298113C5_DB143.pdf#page=49) | 201 和 203 按历史用途布置。202、204、206 只显示门口。[就业办公地址](https://www.xiaozhaozhushou.net/seo/jiuyewang-lvliangxueyuan.html)指向南二层，仅作分区参考，房间次序和门距均为估算。[二层横廊上的侧牌和展板](https://kernova-dev.github.io/snow-at-llu/gallery.html#xin-s-turn-2)用于指路，未核实实物 |
 | 三层 | [301、304 上机比赛](https://jsjx.llu.edu.cn/info/1530/3741.htm) · [2017 年报名公告的 303](https://oa.sxjyksfw.cn/news/qtshks/20171215/n475533214.html) · [309 机房](https://xxyxdjyc.llu.edu.cn/info/1091/16952.htm) | 301 和 304 的比赛照片未逐张标房号，304 的大小和桌数为示意。303 只到门外。309 的侧廊、门位根据可见线索补绘 |
 | 四层 | [409 机房](https://xxyxdjyc.llu.edu.cn/info/1091/16452.htm) | 沿用木条吊顶、蓝帘和黑椅，接入四层前厅与横廊 |
 | 五层 | [教务部通知](https://jwc.llu.edu.cn/info/1875/6299.htm) · [微格教室照片](https://xxyxdjyc.llu.edu.cn/jscg/wgjs.htm) · [两间教室的资料](https://jyfzjjh.llu.edu.cn/info/1743/17643.htm) · [501 门牌记录](https://pjb.llu.edu.cn/__local/6/EC/31/E6CD96AEF138C49A3BE6EAB6CEE_298113C5_DB143.pdf#page=23) | 门楼附近设置两间微格教室，参考前后两个角度布置观察窗、顶灯、黑板、桌椅和木地板。两间房的朝向和位置为估算，不能确认哪一间叫 501 |
