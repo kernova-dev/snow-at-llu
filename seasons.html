@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f6f1">
+<title>吕院四季 · 吕梁学院实机画册</title>
+<meta name="description" content="在吕梁学院八处取景地，切换春夏秋冬和白天、黄昏、夜晚，选一幅风景走进去。">
+<meta property="og:image" content="https://kernova-dev.github.io/snow-at-llu/media/season-fountain-21-e7e104cf87b.webp"><link rel="canonical" href="https://kernova-dev.github.io/snow-at-llu/seasons.html"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182e31;--forest:#174d47;--line:#d7dcd6;--hint:#556461;--edge:clamp(20px,4.5vw,94px);--paper:#f7f6f1}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.6 system-ui,'PingFang SC','Microsoft Yahei',sans-serif}
+a,button{font:inherit;cursor:pointer;touch-action:manipulation;border:0;background:none;text-decoration:none;color:inherit;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid #cd7349;outline-offset:3px}
+button:active{transform:translateY(1px)}
+svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,p,figure{margin:0}
+.wrap{width:calc(100% - var(--edge) * 2);max-width:1740px;margin:auto}
+header,.mark,nav,nav a,.index,.chooser,.selector,#walk,.jump,.close{display:flex;align-items:center}
+header{justify-content:space-between;padding:clamp(18px,3.5vh,42px) 0}
+.mark{gap:14px}
+.mark h1{font:700 clamp(23px,2.1vw,35px)/1 STKaiti,KaiTi,serif;letter-spacing:.064em}
+.stamp{display:inline-grid;place-items:center;border-radius:6px;background:#ac4936;color:#fff7ec;padding:3px;transform:rotate(-3deg)}
+.stamp svg{width:25px;height:25px;stroke-width:1.2}
+.mark small{font-size:13px;color:var(--hint);border-left:1px solid #abb6b2;padding-left:14px;line-height:1;letter-spacing:.13em}
+nav{gap:26px;font-size:14px}
+nav a{gap:6px;padding:7px 0}
+nav svg{height:16px;width:16px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,22vw,370px);align-items:center;gap:clamp(26px,3.68vw,72px)}
+figure{position:relative;isolation:isolate;aspect-ratio:16/9;background:#c5d3d8;overflow:hidden;border-radius:7px}
+#scene,#zoomed{width:100%;height:100%;object-fit:contain;display:block}
+#scene{cursor:zoom-in}
+figure:after{content:"";position:absolute;inset:auto 0 0;height:19%;background:linear-gradient(transparent,#06192363);pointer-events:none;z-index:1}
+.caption{display:flex;align-items:center;justify-content:space-between;position:absolute;bottom:14px;left:20px;right:16px;color:white;z-index:2;font-size:14px;letter-spacing:.096em;text-shadow:0 1px 5px #142431}
+#enlarge,.close{border-radius:50%;color:white;background:#12222468;border:1px solid #ffffff91;display:grid;place-items:center;width:39px;height:39px;backdrop-filter:blur(7px)}
+#enlarge:hover,.close:hover{background:#132a2cd4}
+#busy{position:absolute;inset:0;display:grid;place-items:center;background:#10222e4a;color:white;z-index:3}
+#busy[hidden]{display:none}
+#busy p{padding:8px 16px;background:#14292ada;border-radius:6px}
+.panel{padding-block:3px}
+.index{gap:12px;justify-content:space-between;font-size:13px;font-variant-numeric:tabular-nums;color:var(--hint);letter-spacing:.08em}
+.index strong{color:var(--forest);font-size:19px;font-weight:550;letter-spacing:.035em}
+.jump{gap:7px}
+.jump button{display:grid;place-items:center;width:36px;height:36px;border:1px solid #c5cec6;border-radius:50%}
+.jump button:hover{color:white;background:var(--forest)}
+h2{font:600 clamp(29px,2.63vw,46px)/1.22 'STSong','Songti SC','SimSun',serif;letter-spacing:.04em;margin:clamp(11px,2.4vh,25px) 0 11px}
+#hint{font-size:14px;line-height:1.82;color:var(--hint);text-wrap:pretty;min-height:3.64em}
+.settings{margin-top:clamp(14px,2.85vh,32px);padding-top:clamp(14px,2.88vh,32px);border-top:1px solid var(--line)}
+.chooser{gap:14px;white-space:nowrap}
+.chooser+.chooser{margin-top:14px}
+.chooser>span{font-size:13px;color:var(--hint)}
+.selector{gap:6px;flex:1}
+.selector button{display:flex;align-items:center;justify-content:center;gap:5px;flex:1;border-radius:5px;height:39px;font-size:14px;border:1px solid #cdd4ce;transition:background .15s}
+.selector button:hover{background:#e9ece6}
+.selector button[aria-pressed=true]{color:var(--forest);font-weight:650;background:#e0ebe4;border-color:var(--forest)}
+#season button:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--leaf)}
+#walk{margin-top:clamp(18px,3.3vh,37px);justify-content:space-between;background:var(--forest);color:white;border-radius:6px;padding:13px 20px;font-size:16px;letter-spacing:.05em;transition:background .15s}
+#walk:hover{background:#0c3936}
+#rail{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(10px,1.3vw,28px);margin:clamp(20px,3.6vh,46px) 0 0}
+#rail button{display:grid;gap:8px;justify-items:start;text-align:left;color:var(--hint);font-size:14px}
+#rail img{width:100%;aspect-ratio:16/9;border-radius:4px;object-fit:cover;display:block;filter:saturate(.84);transition:filter .21s}
+#rail button:hover img{filter:saturate(1.1)}
+#rail button[aria-pressed=true] img{outline:2px solid var(--forest);outline-offset:3px;filter:none}
+#rail button[aria-pressed=true]{color:var(--forest);font-weight:650}
+footer{font-size:12px;color:#62716f;border-top:1px solid var(--line);margin-top:clamp(15px,3vh,35px);padding:14px 0 22px}
+dialog{width:100%;max-width:none;height:100%;max-height:none;border:0;background:#0a1216;overflow:hidden;padding:0}
+dialog::backdrop{background:#0a1216}
+.close{position:absolute;right:20px;top:20px}
+@media(max-width:1130px) and (min-width:851px){:root{--edge:26px}.hero{gap:23px;grid-template-columns:minmax(0,1fr) 260px}.settings{padding-top:13px;margin-top:12px}.chooser{gap:10px}#walk{margin-top:16px}h2{margin:10px 0}.selector button{height:36px}}
+@media(max-width:850px) and (min-height:530px),(max-aspect-ratio:4/5){
+  :root{--edge:18px}
+  header{padding:22px 0}
+  .hero{display:contents}
+  main{display:flex;flex-direction:column}
+  .panel{order:3;padding:16px 0 0}
+  .index{float:right;gap:8px}
+  .index>div:first-child{display:none}
+  #rail{display:flex;gap:14px;overflow:auto;scrollbar-width:none;margin:10px -18px 0;padding:6px 18px 4px;scroll-snap-type:x proximity}
+  #rail button{display:block;flex:0 0 26%;scroll-snap-align:center;font-size:12px}
+  #rail img{margin-bottom:5px}
+  h2{margin:0 0 9px;font-size:26px;line-height:36px}
+  #hint{min-height:auto;line-height:1.7}
+  .mark{gap:9px}.mark small{font-size:11px;padding-left:9px}
+  nav a{font-size:13px}nav a:first-child{display:none}
+  .settings{margin-top:16px;padding-top:15px}
+  .chooser+.chooser{margin-top:10px}#walk{margin-top:18px}
+  .caption{font-size:12px;left:12px;right:9px;bottom:8px}
+  #enlarge{width:33px;height:33px}
+  footer{margin-top:18px}
+}
+@media(orientation:landscape) and (max-height:529px){
+  :root{--edge:max(15px,env(safe-area-inset-left),env(safe-area-inset-right))}
+  header{padding:8px 0}.mark h1{font-size:20px}.stamp svg{height:18px;width:18px}nav{font-size:12px}nav a{padding:0}
+  .hero{grid-template-columns:minmax(0,1fr) minmax(214px,31%);gap:17px}
+  .panel{padding:0;position:relative}.index{position:absolute;right:0;top:0}.index>div:first-child,#hint{display:none}
+  h2{font-size:clamp(18px,2.4vw,25px);margin:0;line-height:34px}
+  .jump{gap:4px}.jump button{width:32px;height:32px}
+  .settings{padding-top:0;border:0;margin-top:10px}.chooser{gap:8px}.chooser>span{font-size:12px}
+  .selector{gap:4px}.selector button{height:34px;font-size:13px;gap:3px}
+  .chooser+.chooser{margin-top:9px}
+  #walk{padding:7px 13px;font-size:14px;margin-top:13px}
+  .caption{font-size:12px;bottom:8px;right:9px;left:12px}
+  #enlarge{height:32px;width:32px}
+  #rail{margin-top:13px;gap:10px}#rail button{justify-items:center;font-size:12px;gap:5px}
+  footer{margin-top:12px}
+}
+@media(orientation:portrait) and (max-height:700px){
+  header{padding:12px 0}.panel{padding-top:9px}
+  #hint{font-size:13px;line-height:1.45}
+  #rail{padding-top:5px;margin-top:6px}
+  #rail img{margin-bottom:2px}
+  h2{margin-bottom:6px;font-size:23px}
+  .settings{padding-top:9px;margin-top:10px}
+  .chooser+.chooser{margin-top:7px}
+  .selector button{height:36px}
+  #walk{padding:10px 15px;font-size:15px;margin-top:12px}
+}
+@media(max-width:355px){.mark small{display:none}}
+@media(orientation:landscape) and (max-height:529px) and (max-width:700px){
+  #rail{gap:9px}
+  #rail button{font-size:11px;white-space:nowrap}
+}
+@media(orientation:landscape) and (max-height:529px) and (min-aspect-ratio:2/1){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(230px,35%)}
+  figure{max-height:calc(100dvh - 148px);width:auto;max-width:100%;justify-self:center}
+  #rail{margin-top:12px}
+  #rail button{gap:3px}
+}
+@media(prefers-reduced-motion:reduce){*,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="mark">
+    <span class="stamp" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M14 14C2 12 7 3 14 4c7-1 12 8 0 10Zm0 0c2-12 11-7 10 0 1 7-8 12-10 0Zm0 0c12 2 7 11 0 10-7 1-12-8 0-10Zm0 0C12 26 3 21 4 14 3 7 12 2 14 14Z"/><circle cx="14" cy="14" r="1.6"/></svg></span>
+    <h1>吕院四季</h1><small>实机画册</small>
+  </div>
+  <nav aria-label="更多视角"><a href="buildings.html">建筑对照</a>
+  <a href="./">漫游主页<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a></nav>
+</header>
+<main>
+  <div class="hero">
+    <figure>
+      <img id="scene" alt="吕梁学院三维漫游实机画面" width="1920" height="1080">
+      <figcaption class="caption"><span id="moment"></span><button type="button" id="enlarge" aria-label="放大画面"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M4 15v5h5"/></svg></button></figcaption>
+      <div id="busy" role="status"><p>正在取景…</p></div>
+    </figure>
+    <section class="panel" aria-label="选择画面">
+      <div class="index"><div><strong id="number"></strong>　/　08</div>
+        <div class="jump">
+          <button id="prev" aria-label="上一个地点"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg></button>
+          <button id="next" aria-label="下一个地点"><svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <h2 id="title" aria-live="polite"></h2>
+      <p id="hint"></p>
+      <div class="settings">
+        <div class="chooser"><span>季节</span><div class="selector" id="season" role="group" aria-label="季节">
+          <button style="--leaf:#d78993">春</button><button style="--leaf:#478569">夏</button><button style="--leaf:#d9933b">秋</button><button style="--leaf:#739bc1">冬</button>
+        </div></div>
+        <div class="chooser"><span>时间</span><div class="selector" id="time" role="group" aria-label="时间">
+          <button>白天</button><button>黄昏</button><button>夜晚</button>
+        </div></div>
+      </div>
+      <a id="walk" href="./">从这里开始漫游<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+    </section>
+  </div>
+  <div id="rail" role="group" aria-label="八处取景地"></div>
+</main>
+<footer>吕梁学院新校区 · 非官方三维漫游　画面由漫游场景渲染，建筑与绿化按公开影像估算。</footer>
+</div>
+<dialog id="zoom" aria-label="大图"><img id="zoomed" alt=""><button class="close" aria-label="关闭大图"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></dialog>
+<noscript>开启 JavaScript 后可选择季节与地点。</noscript>
+<script>
+const {views,seasons,times,images,app}={"views":[{"id":"gate","title":"南门","hint":"穿过校门，绕过校名石，可以沿大明湖走向图书馆。","tile":"season-gate-31-min-c834009f415.webp","images":[["season-gate-00-13d98819eaa.webp","season-gate-01-3e652028835.webp","season-gate-02-5a1fc26d4c8.webp"],["season-gate-10-a5723ad6d11.webp","season-gate-11-27a15fe7a8d.webp","season-gate-12-c263b08f803.webp"],["season-gate-20-119a2cdfbcf.webp","season-gate-21-73e72c8c675.webp","season-gate-22-ea02224e653.webp"],["season-gate-30-4cb3c5756b1.webp","season-gate-31-11ff57674ca.webp","season-gate-32-cfa21fee794.webp"]]},{"id":"fountain","title":"大明湖南岸","hint":"沿水面向北看，吕子桥、旗台和图书馆在同一条中轴线上。","tile":"season-fountain-10-min-c63e18ddfde.webp","images":[["season-fountain-00-d08f6010797.webp","season-fountain-01-df6d21a999b.webp","season-fountain-02-8c387202ac8.webp"],["season-fountain-10-db963143bf1.webp","season-fountain-11-a169ebe1f94.webp","season-fountain-12-6988b3b092c.webp"],["season-fountain-20-058e23ecfe4.webp","season-fountain-21-e7e104cf87b.webp","season-fountain-22-b118be606e0.webp"],["season-fountain-30-3debe3d355c.webp","season-fountain-31-f542ce18bb1.webp","season-fountain-32-3856c4a5bd5.webp"]]},{"id":"lake-seat","title":"湖畔秋千","hint":"走到木秋千旁，隔着垂柳望向湖对岸。","tile":"season-lake-seat-21-min-03916dc21be.webp","images":[["season-lake-seat-00-f6b75f5cb86.webp","season-lake-seat-01-b4e4c3535ac.webp","season-lake-seat-02-4ecc733d77d.webp"],["season-lake-seat-10-33ff5e8621a.webp","season-lake-seat-11-a8834d0d8ef.webp","season-lake-seat-12-a16b917908b.webp"],["season-lake-seat-20-a887ddce73b.webp","season-lake-seat-21-76028a0c579.webp","season-lake-seat-22-895bbc7ffb2.webp"],["season-lake-seat-30-7c38015db62.webp","season-lake-seat-31-ce7f931ddfc.webp","season-lake-seat-32-6b9f7e93209.webp"]]},{"id":"bridge","title":"吕子桥","hint":"沿桥面走到中央，向左转看湖水里的倒影。","tile":"season-bridge-32-min-e13161d071a.webp","images":[["season-bridge-00-36825bdc071.webp","season-bridge-01-cc42bec89b9.webp","season-bridge-02-3462e644080.webp"],["season-bridge-10-e6ecb07ab77.webp","season-bridge-11-a795427f9db.webp","season-bridge-12-726d340ad65.webp"],["season-bridge-20-fee91661f76.webp","season-bridge-21-5abb4e1f5fc.webp","season-bridge-22-a79a6ec9418.webp"],["season-bridge-30-1f8aa0378b1.webp","season-bridge-31-8a8034e7011.webp","season-bridge-32-5c29d53cb7f.webp"]]},{"id":"library","title":"逸夫图书馆","hint":"沿广场上的拼缝走近入口，登上分为两段的石阶。","tile":"season-library-00-min-e1583427279.webp","images":[["season-library-00-41136cb5fd5.webp","season-library-01-3b2d9c0b181.webp","season-library-02-a9d6bf0fcb9.webp"],["season-library-10-63486541de1.webp","season-library-11-907062a8710.webp","season-library-12-8fdba27eff1.webp"],["season-library-20-efb57f6e4c3.webp","season-library-21-890bb82b202.webp","season-library-22-761c39f73a4.webp"],["season-library-30-5e2644e5ded.webp","season-library-31-845d87027e1.webp","season-library-32-c711f5cc99b.webp"]]},{"id":"hongxin-front","title":"弘信楼","hint":"穿过白色门楼，可以从两边的玻璃门厅进楼。","tile":"season-hongxin-front-31-min-6b338b30534.webp","images":[["season-hongxin-front-00-c19877c368a.webp","season-hongxin-front-01-ae88c595fdc.webp","season-hongxin-front-02-9684ef9fb8f.webp"],["season-hongxin-front-10-1d2947ea3b0.webp","season-hongxin-front-11-eb1ec42fa5c.webp","season-hongxin-front-12-b3037fe6266.webp"],["season-hongxin-front-20-6b52958fad1.webp","season-hongxin-front-21-7907d63dfc7.webp","season-hongxin-front-22-1914c8d3ee7.webp"],["season-hongxin-front-30-99525646f0b.webp","season-hongxin-front-31-56012334718.webp","season-hongxin-front-32-88781f4c8d0.webp"]]},{"id":"greenway","title":"东侧步道","hint":"沿红色步道向北走，左手是弘博楼前的草坪。","tile":"season-greenway-00-min-a535ca8becc.webp","images":[["season-greenway-00-e152dbdcc66.webp","season-greenway-01-3cd0be8364e.webp","season-greenway-02-709826e2751.webp"],["season-greenway-10-4f7e00086d2.webp","season-greenway-11-a6a4199a8fe.webp","season-greenway-12-a8c200aaf95.webp"],["season-greenway-20-04f3277dc12.webp","season-greenway-21-82b3c6d59f6.webp","season-greenway-22-ae3686eb62e.webp"],["season-greenway-30-fb578e8d347.webp","season-greenway-31-36a349faa80.webp","season-greenway-32-567893dcfb5.webp"]]},{"id":"poplars","title":"杨树林","hint":"沿着草坪灯旁的砖路前行，出树林后就是文华苑。","tile":"season-poplars-20-min-e0eaae0bf0a.webp","images":[["season-poplars-00-fd32906a4da.webp","season-poplars-01-742eb509e28.webp","season-poplars-02-1d11f0b9932.webp"],["season-poplars-10-545260d0e92.webp","season-poplars-11-405a47ba976.webp","season-poplars-12-f0807530568.webp"],["season-poplars-20-84eaa1e9d84.webp","season-poplars-21-08dade9b729.webp","season-poplars-22-167c5461689.webp"],["season-poplars-30-b6a991b5fb1.webp","season-poplars-31-988c30afe56.webp","season-poplars-32-8c2b554a95b.webp"]]}],"seasons":["spring","summer","autumn","winter"],"times":["day","dusk","night"],"images":"media/","app":"./"}
+const $=id=>document.getElementById(id)
+const params=new URL(location.href).searchParams
+function choice(list,key,fallback){
+  const value=list.indexOf(params.get(key))
+  return value<0?fallback:value
+}
+let place=choice(views.map(a=>a.id),'at',1)
+let season=choice(seasons,'season',2)
+let hour=choice(times,'time',1)
+const quality=params.get('quality')
+const zoom=$('zoom')
+const opacity=matchMedia('(prefers-reduced-motion:reduce)')
+const rail=$('rail')
+views.forEach((v,i)=>{
+  const b=document.createElement('button')
+  const tile=new Image(240,135)
+  tile.src=images+v.tile;tile.alt='';tile.style.height='auto'
+  b.append(tile,document.createTextNode(v.title))
+  b.onclick=()=>{place=i;select()}
+  rail.append(b)
+})
+let request=0,loading
+const mark=(group,j)=>Array.from(group.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===j)))
+function select(){
+  const v=views[place]
+  const label='春夏秋冬'[season]+'季 · '+['白天','黄昏','夜晚'][hour]+(season===3?' · 中雪':'')
+  $('number').textContent=String(place+1).padStart(2,'0')
+  $('title').textContent=v.title
+  $('hint').textContent=v.hint
+  $('moment').textContent=label
+  document.title=v.title+' · '+label+' | 吕院四季'
+  for(const [group,active] of [[rail,place],[$('season'),season],[$('time'),hour]])mark(group,active)
+  const target=rail.children[place],box=rail.getBoundingClientRect(),item=target.getBoundingClientRect()
+  if(item.left<box.left||item.right>box.right)rail.scrollBy({left:item.left-box.left-(box.width-item.width)*.5,behavior:opacity.matches?'auto':'smooth'})
+  const args=new URLSearchParams({at:v.id,season:seasons[season],time:times[hour]})
+  if(quality==='full'||quality==='lite')args.set('quality',quality)
+  $('walk').href=app+'?'+args
+  if(location.protocol!=='file:')history.replaceState(null,'','?'+args)
+  const token=++request
+  const photo=new Image()
+  const busy=$('busy')
+  busy.hidden=true
+  clearTimeout(loading)
+  busy.onclick=null
+  $('enlarge').disabled=true
+  loading=setTimeout(()=>{
+    busy.hidden=false;busy.firstElementChild.textContent='正在取景…'
+  },160)
+  photo.alt=v.title+' · '+label+' · 三维实机画面'
+  photo.onload=()=>{
+    if(token!==request)return
+    clearTimeout(loading)
+    for(const id of ['scene','zoomed']){
+      const img=$(id)
+      img.src=photo.src;img.alt=photo.alt
+    }
+    $('enlarge').disabled=false
+    busy.hidden=true
+  }
+  photo.onerror=()=>{
+    if(token!==request)return
+    clearTimeout(loading)
+    const retry=document.createElement('button')
+    retry.textContent='加载失败，点此重试'
+    retry.onclick=select
+    busy.firstElementChild.replaceChildren(retry)
+    busy.hidden=false
+  }
+  photo.src=images+v.images[season][hour]
+}
+Array.from($('season').children).forEach((b,i)=>b.onclick=()=>{season=i;select()})
+Array.from($('time').children).forEach((b,i)=>b.onclick=()=>{hour=i;select()})
+const step=dir=>{place=(place+dir+views.length)%views.length;select()}
+$('prev').onclick=()=>step(-1)
+$('next').onclick=()=>step(1)
+$('enlarge').onclick=()=>zoom.showModal()
+document.querySelector('.close').onclick=()=>zoom.close()
+let x=0,y=0,swiped=false
+for(const img of [$('scene'),$('zoomed')]){
+  img.addEventListener('touchstart',e=>{
+    swiped=false;x=e.touches[0].clientX;y=e.touches[0].clientY
+  },{passive:true})
+  img.addEventListener('touchend',e=>{
+    const t=e.changedTouches[0],dx=t.clientX-x
+    if(!e.touches.length&&Math.abs(dx)>54&&Math.abs(dx)>1.8*Math.abs(t.clientY-y)){
+      swiped=true;step(dx<0?1:-1)
+    }
+  },{passive:true})
+  img.addEventListener('click',()=>{
+    if(!swiped){if(zoom.open)zoom.close();else $('enlarge').click()}
+    swiped=false
+  })
+}
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.metaKey||e.ctrlKey)return
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault()
+    step(e.key==='ArrowLeft'?-1:1)
+  }
+})
+select()
+</script>
+</body>
+</html>

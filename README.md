@@ -1,8 +1,18 @@
-# 雪落吕院
+# 雪落吕院 · 吕梁学院四季漫游
 
-[打开吕梁学院雪景漫游](https://kernova-dev.github.io/snow-at-llu/) · [40 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 73 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [48 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
 
-在实机画册中拖动分隔线比较弘信楼的两版外观。点一张图放大，然后选“进入场景”或“手机扫码”，即可从图中的位置开始逛。也可以用手机扫[楼前进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-walk.png)或[晋绥广场进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-jinsui-walk.png)。
+## 站在同一处看四季
+
+点右上角的“四季”，选春、夏、秋、冬，再选白天、黄昏或夜晚。12 种组合都能步行、进楼和俯瞰。默认是冬季黄昏、中雪。冬天还可以单独调节雪量，切换到其他季节后积雪消失，回到冬天会恢复之前的选择。
+
+[春日东侧步道](https://kernova-dev.github.io/snow-at-llu/?at=greenway&season=spring&time=day) · [夏日湖畔黄昏](https://kernova-dev.github.io/snow-at-llu/?at=fountain&season=summer&time=dusk) · [秋日杨树林](https://kernova-dev.github.io/snow-at-llu/?at=poplars&season=autumn&time=day) · [冬夜弘信楼](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front&season=winter&time=night)
+
+[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 8 处地点的 96 张全高清画面。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
+
+[从旗台看弘信楼](https://kernova-dev.github.io/snow-at-llu/buildings.html#hongxin-axis) · [图书馆石阶](https://kernova-dev.github.io/snow-at-llu/buildings.html#library-stairs) · [弘博楼前草坪](https://kernova-dev.github.io/snow-at-llu/buildings.html#lawn) · [校名石花坛](https://kernova-dev.github.io/snow-at-llu/buildings.html#stone)
+
+在楼内实机画册中拖动分隔线比较弘信楼的两版外观。点一张图放大，然后选“进入场景”或“手机扫码”，即可从图中的位置开始逛。也可以用手机扫[楼前进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-walk.png)或[晋绥广场进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-jinsui-walk.png)。
 
 从学院路南门出发，沿大明湖西岸走上吕子桥，经过英雄广场，走进逸夫图书馆二楼门厅。地图上可选 28 个地点。也可以从[弘信楼西面](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front)、[艺术楼琴房上空](https://kernova-dev.github.io/snow-at-llu/?at=arts-roof)、[东北转盘](https://kernova-dev.github.io/snow-at-llu/?at=market)开始，或从[北篮球场旁走进文韬苑](https://kernova-dev.github.io/snow-at-llu/?at=tao-room&walk=1)。
 
@@ -63,7 +73,7 @@
 
 手机打开即横屏，轻触加载画面或开始操作即可向浏览器申请全屏。部分浏览器会保留地址栏。可从系统浏览器菜单选择“安装应用”或“添加到主屏幕”，支持的手机下次点图标即可直接横屏全屏启动。右上角可退出横屏或单独切换全屏。拖动左下角摇杆移动，滑动画面环顾，双指缩放。
 
-桌面端用 W A S D 行走、鼠标拖动环顾，按 G 自由环顾，Esc 退出，M 打开地图，F 全屏。右上角可开启环境音，更换天色和雪量。
+桌面端用 W A S D 行走、鼠标拖动环顾，按 G 自由环顾，Esc 退出，M 打开地图，F 全屏。右上角可开启环境音，更换季节、时段和冬季雪量。
 
 - 默认使用与电脑相同的高清贴图，先进入校园再按张补充细节。手机持续掉帧时会自动调节绘制分辨率。点右上角的问号，随时可在“自动调节”和“固定高清”之间切换，保留当前机位。
 - [固定高清版](https://kernova-dev.github.io/snow-at-llu/?quality=full) 适合性能充足的设备，固定高分辨率绘制。
@@ -74,7 +84,7 @@
 
 ## 创作说明
 
-本项目是独立制作的非官方三维冬景漫游。默认日暮、中雪。校园轮廓、建筑和步道根据公开影像估算，楼高、楼距、绿化和室内陈设未做现场测绘。“雪景画册”的三幅图为参考实景生成的作品。“楼内实机画册”和无声进楼短片均由本项目三维场景渲染。场景未达到测绘级 1∶1 精度，请勿用于实地导航。
+本项目是独立制作的非官方三维四季漫游。默认冬季黄昏、中雪。校园轮廓、建筑和步道根据公开影像估算，楼高、楼距、绿化和室内陈设未做现场测绘。“雪景画册”的三幅图为参考实景生成的作品。“四季实机画册”、“楼内实机画册”和无声进楼短片均由本项目三维场景渲染。场景未达到测绘级 1∶1 精度，请勿用于实地导航。
 
 ## 实景参考
 
@@ -92,6 +102,12 @@
 | 图书馆内部 | [读者手册第 3 页](https://pjb.llu.edu.cn/__local/5/5A/DA/F4CCC82BB19E0409B853177EE0D_042DF5E9_DAA78.pdf#page=3) · [入口近照](https://xxyxdjyc.llu.edu.cn/info/1091/16752.htm) | 仅开放二楼门厅及相邻阅览区的示意空间，书架、家具和动线有创作成分 |
 
 俯视影像来源为 Esri、Vantor、Earthstar Geographics 和 GIS 用户社区。校界参照 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)。仅作目视比对，建筑和道路在场景中独立建模。
+
+### 室外绿化与台阶
+
+- [校方航拍](https://wlx.llu.edu.cn/info/2234/4444.htm)和[校内影像](https://llxyzs.llu.edu.cn/xiaoyuan.MP4)用于核对旗台、弘信楼门洞与两翼的位置。参考[返校照片](https://www.sina.cn/news/detail/5350977881768003.html)调整白色门楼、竖窗、格栅和入口两侧的绿篱。
+- 根据[展板活动背景中的图书馆入口](https://xxyxdjyc.llu.edu.cn/info/1091/16752.htm)和[升旗现场](https://xtw.llu.edu.cn/info/2029/18969.htm)区分石阶、休息平台与旗台护栏。图书馆模型下段 17 级、上段 10 级，级数和尺寸为影像估算。其他楼前入口参考[艺术系](https://ysx.llu.edu.cn/info/1288/1738.htm)和[校友活动照片](https://hzjlb.llu.edu.cn/info/1361/3981.htm)。
+- 结合俯视影像和后勤部门的[林间照明](https://hqc.llu.edu.cn/info/1696/7091.htm)、[绿地与园路](https://hqc.llu.edu.cn/info/1696/5721.htm)和[暑期校园](https://hqc.llu.edu.cn/info/1710/7471.htm)照片，调整校名石周围的绿地、弘博楼前弧形小路、图书馆北侧树列及步道照明。单株树木、花期、叶色、喷泉启停、亮灯和积雪范围按场景模拟。
 
 ### 弘信楼与室内取材
 
@@ -145,7 +161,7 @@
 
 ### 建筑实机对照的取材
 
-[40 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。31 组室外画面用相同机位，包含 1 组夜色对照。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
+[48 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。39 组室外对照中，35 组使用同一机位，另有 4 组随弘信楼门楼调整取景。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
 
 | 区域 | 公开影像和资料 | 可对照的部分 |
 | --- | --- | --- |
@@ -163,6 +179,7 @@
 ## 素材说明
 
 - 网页使用 Three.js，见 [MIT 许可](THREE-LICENSE.txt)。
+- 无雪地表使用 [ambientCG 的 Grass 004](https://ambientcg.com/view?id=Grass004)（[CC0](https://docs.ambientcg.com/license/)）和 [Poly Haven 的 Asphalt 01](https://polyhaven.com/a/asphalt_01)（[CC0](https://polyhaven.com/license)）。
 - 天空及表面材质来自 [Poly Haven](https://polyhaven.com/license) 的 CC0 资源。使用了 belfast_sunset_puresky、snow_01、snow_02、snow_05、asphalt_snow、brick_pavement_02、granite_tile、granite_tile_03、bark_willow、concrete_tile_facade、wood_planks_grey、red_brick_03、fir_tree_01、marble_01、terrazzo_tiles 和 wood_table_001。窗内布景及部分冬季树枝使用本项目生成的纹理。
 - 环境声根据 BigSoundBank 的 CC0 录音剪辑混音，取自[雪地步行](https://bigsoundbank.com/on-snow-s0208.html)、[踩雪声](https://bigsoundbank.com/footstep-in-the-snow-2-s2890.html)、[木地板](https://bigsoundbank.com/steps-on-a-wooden-floor-2-s1516.html)、[硬地脚步](https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html)和[树间风声](https://bigsoundbank.com/wind-in-a-tree-s0659.html)。
 - 本仓库仅包含网页运行文件与说明。场景材质按所选画质逐步载入，画册和音效按需读取。网页无注册、无第三方统计脚本，拍照在当前设备完成。
