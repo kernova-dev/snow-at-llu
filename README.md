@@ -1,6 +1,17 @@
 # 雪落吕院 · 吕梁学院四季漫游
 
-[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [60 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [80 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+
+## 走到怡丁轩
+
+在「校园地图」点「室外近景」，可从 30 个位置开始游览。进入近景时会保留当前季节和时段。手机上可在近景列表中上下滑动。
+
+- [手机扫码直达](media/qr-yidingxuan.png) · [从东南路口走到一楼](https://kernova-dev.github.io/snow-at-llu/?at=yidingxuan&season=winter&time=dusk&walk=1)会经过斑马线和南墙外的钢梯。转向采光棚，穿过玻璃门就到餐厅。途中可接手方向。
+- [夏天看楼顶红字](https://kernova-dev.github.io/snow-at-llu/?at=yiding-sign&season=summer&time=day) · [春天看东广场](https://kernova-dev.github.io/snow-at-llu/?at=yiding-east&season=spring&time=day) · [秋天从北侧上台阶](https://kernova-dev.github.io/snow-at-llu/?at=yiding-north&season=autumn&time=dusk) · [冬夜的南门](https://kernova-dev.github.io/snow-at-llu/?at=yiding-porch&season=winter&time=night)
+- [东侧长平台](https://kernova-dev.github.io/snow-at-llu/?at=yiding-deck&season=summer&time=day)两端都能上下。[南面外钢梯](https://kernova-dev.github.io/snow-at-llu/?at=yiding-steps&season=summer&time=day)能登上红雨檐下的平台。模型开放的进楼通道在南面内院。10 个餐厅近景均可选择「进楼漫游」。
+- [田径场东南门](https://kernova-dev.github.io/snow-at-llu/?at=track-gate&season=autumn&time=day) · [主席台](https://kernova-dev.github.io/snow-at-llu/?at=rostrum&season=summer&time=day) · [球场网门](https://kernova-dev.github.io/snow-at-llu/?at=court-net&season=spring&time=day) · [田径场南充电棚](https://kernova-dev.github.io/snow-at-llu/?at=charging&season=summer&time=day) · [棚下的插座](https://kernova-dev.github.io/snow-at-llu/?at=outlets&season=summer&time=dusk)
+- [怡丁轩与田径场的 53 秒四季漫步](https://kernova-dev.github.io/snow-at-llu/media/yidingxuan-walk.mp4)是无声实机短片。沿东广场走上平台，穿过田径场网门，再看充电棚和冬夜的餐厅入口。
+- [新旧版本对照](https://kernova-dev.github.io/snow-at-llu/buildings.html#yiding-sign)可左右拖动看楼体变化。下面的实拍来源链接指向原站。两侧画面均为模型渲染。
 
 ## 站在同一处看四季
 
@@ -8,7 +19,7 @@
 
 [春日东侧步道](https://kernova-dev.github.io/snow-at-llu/?at=greenway&season=spring&time=day) · [夏日湖畔黄昏](https://kernova-dev.github.io/snow-at-llu/?at=fountain&season=summer&time=dusk) · [秋日杨树林](https://kernova-dev.github.io/snow-at-llu/?at=poplars&season=autumn&time=day) · [冬夜弘信楼](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front&season=winter&time=night)
 
-[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 20 处地点的 240 张全高清画面。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
+[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 40 处地点的 480 张全高清画面。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
 
 [春日图书馆侧阶](https://kernova-dev.github.io/snow-at-llu/?at=library-corner&season=spring&time=day) · [夏日吕子桥下](https://kernova-dev.github.io/snow-at-llu/?at=willow-arch&season=summer&time=day) · [秋日圆楼北园](https://kernova-dev.github.io/snow-at-llu/?at=west-curve&season=autumn&time=day) · [冬夜南门](https://kernova-dev.github.io/snow-at-llu/?at=gate-lights&season=winter&time=night)
 
@@ -88,7 +99,7 @@
 
 ## 创作说明
 
-本项目是独立制作的非官方三维四季漫游。默认冬季黄昏、中雪。校园轮廓、建筑和步道根据公开影像估算，楼高、楼距、绿化和室内陈设未做现场测绘。“雪景画册”的三幅图为参考实景生成的作品。“四季实机画册”、“楼内实机画册”和无声进楼短片均由本项目三维场景渲染。场景未达到测绘级 1∶1 精度，请勿用于实地导航。
+本项目是独立制作的非官方三维四季漫游。默认冬季黄昏、中雪。校园轮廓、建筑和步道根据公开影像估算，楼高、楼距、绿化和室内陈设未做现场测绘。“雪景画册”的三幅图为参考实景生成的作品。“四季实机画册”、“楼内实机画册”和两段无声短片均由本项目三维场景渲染。场景未达到测绘级 1∶1 精度，请勿用于实地导航。
 
 ## 实景参考
 
@@ -106,6 +117,18 @@
 | 图书馆内部 | [读者手册第 3 页](https://pjb.llu.edu.cn/__local/5/5A/DA/F4CCC82BB19E0409B853177EE0D_042DF5E9_DAA78.pdf#page=3) · [入口近照](https://xxyxdjyc.llu.edu.cn/info/1091/16752.htm) | 仅开放二楼门厅及相邻阅览区的示意空间，书架、家具和动线有创作成分 |
 
 俯视影像来源为 Esri、Vantor、Earthstar Geographics 和 GIS 用户社区。校界参照 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)。仅作目视比对，建筑和道路在场景中独立建模。
+
+### 怡丁轩、球场与沿街设施
+
+| 地点 | 公开依据 | 能对上的细节及估算范围 |
+|---|---|---|
+| 怡丁轩东南角 | [生物与食品工程系迎新图文](https://mp.weixin.qq.com/s/zE9B6Q1fdeYV5qjMNREKQg) · [后勤用餐指南](https://hqc.llu.edu.cn/info/1697/6691.htm) · [暑期维修](https://hqc.llu.edu.cn/info/1696/6831.htm) | 结合两面墙的透视和窗列间距，调整东南转角、方窗凹口、横向玻璃和红色楼名。南墙的长窗夹在两组方窗之间。东墙上的宣传标语按维修照片取字，两块宣传画另绘。 |
+| 怡丁轩东、西两面和南面 | [东广场义诊现场](https://hqc.llu.edu.cn/info/1693/6541.htm) · [体育场远景](https://www.llu.edu.cn/info/1191/64621.htm) · [艺术系生活指南](https://ysx.llu.edu.cn/info/1372/1914.htm) · [俯视图](https://www.arcgis.com/apps/mapviewer/index.html?center=111.1391,37.5819&level=18&basemap=satellite) | 复原柱廊、屏幕、球形灯、外钢梯和西面五字屋顶牌。店铺排列、南面采光棚、北侧后勤区、天窗高度和门的位置缺少连续近照。东平台两端各 10 级、外钢梯 40 级是模型参数，未实测。 |
+| 充电棚和车辆 | [校系文明骑行倡议](https://mp.weixin.qq.com/s/8O4znU5yMeC2T5kkHquYRw) · [学生问卷](https://colleges.chat/universities/lu-liang-xue-yuan/) | 骑行图文分别标明田径场南侧、弘毅楼 B 旁和文达苑西侧。白色雨棚、压型隔板和靠墙插座依据田径场南面照片。棚长、车位、插座数量及控制盒细节按比例估算。另两处只画停车带。 |
+| [教学区立柱](https://kernova-dev.github.io/snow-at-llu/?at=teaching-power&season=summer&time=day)与[汽车桩演示](https://kernova-dev.github.io/snow-at-llu/?at=ev-preview&season=summer&time=day) | 学生反馈提到教学楼附近集中充电 | 未核实具体教学楼或桩型。教学区借用已有停车带展示两轮车充电。未找到校内汽车充电桩的可靠点位或照片，只有打开汽车桩演示才显示设备和车位，切换到其他近景即收起。请勿据此寻找充电服务。 |
+| 田径场、球场、校园围栏 | [体育系场馆介绍](https://tyx.llu.edu.cn/info/1560/9333.htm) · [校运会](https://www.llu.edu.cn/info/1191/64621.htm) · [赛场围网](https://sxx.llu.edu.cn/info/1613/6788.htm) · [看台](https://smkxx.llu.edu.cn/info/1352/20513.htm) · [公寓旁球场](https://wzb.llu.edu.cn/info/1135/2561.htm) | 复原绿色菱形围网、活动网门、矮墙、旗台、南弯道大屏和主席台蓝玻璃。南区 11 片、北区 9 片按校方所列篮球场计。田径场南面的彩色场地仅按可见布局建模，未另计入校方数量。校界石柱、栏杆样式、各门的净宽和精确位置为估算。 |
+| 综合训练馆和攀岩墙 | [赛场图文](https://mp.weixin.qq.com/s/8099cDrRC8v_8CO_AbZcCw) · [团委现场](https://xtw.llu.edu.cn/info/2029/8189.htm) · [攀岩墙资料](https://gyzcc.llu.edu.cn/info/1014/6204.htm) | 按照片调整蓝白墙和成对高窗，三段攀岩墙位置与尺度为示意。 |
+| 弘毅楼、文华苑、文达苑、凤凰餐厅 | [弘毅楼门口](https://smkxx.llu.edu.cn/info/1182/20383.htm) · [文达苑合影](https://zwx.llu.edu.cn/info/1301/24965.htm) · [迎新图组](https://mp.weixin.qq.com/s/zE9B6Q1fdeYV5qjMNREKQg) · [餐厅正面](https://hqc.llu.edu.cn/info/1697/6691.htm) | 弘毅楼 A 按五级台阶和三组玻璃门制作，暂放南排。文华苑西排还原红砖边框与窗带。文达苑门前补了砖门套、楼名和横窗。凤凰餐厅南门采用深色门头与垂柳，灰砖墙与屋顶红字暂放西侧，朝向待核。 |
 
 ### 四季室外实景校准
 
@@ -178,7 +201,7 @@
 
 ### 建筑实机对照的取材
 
-[60 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。51 组室外对照中，47 组使用同一机位，另有 4 组随弘信楼门楼调整取景。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
+[80 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。71 组室外对照中，67 组使用同一机位，另有 4 组随弘信楼门楼调整取景。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
 
 | 区域 | 公开影像和资料 | 可对照的部分 |
 | --- | --- | --- |
