@@ -1,6 +1,6 @@
 # 雪落吕院 · 吕梁学院四季漫游
 
-[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [48 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [60 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
 
 ## 站在同一处看四季
 
@@ -8,7 +8,11 @@
 
 [春日东侧步道](https://kernova-dev.github.io/snow-at-llu/?at=greenway&season=spring&time=day) · [夏日湖畔黄昏](https://kernova-dev.github.io/snow-at-llu/?at=fountain&season=summer&time=dusk) · [秋日杨树林](https://kernova-dev.github.io/snow-at-llu/?at=poplars&season=autumn&time=day) · [冬夜弘信楼](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front&season=winter&time=night)
 
-[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 8 处地点的 96 张全高清画面。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
+[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 20 处地点的 240 张全高清画面。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
+
+[春日图书馆侧阶](https://kernova-dev.github.io/snow-at-llu/?at=library-corner&season=spring&time=day) · [夏日吕子桥下](https://kernova-dev.github.io/snow-at-llu/?at=willow-arch&season=summer&time=day) · [秋日圆楼北园](https://kernova-dev.github.io/snow-at-llu/?at=west-curve&season=autumn&time=day) · [冬夜南门](https://kernova-dev.github.io/snow-at-llu/?at=gate-lights&season=winter&time=night)
+
+[登上田径场看台](https://kernova-dev.github.io/snow-at-llu/?at=stand-view&season=spring&time=day) · [走进南区球场](https://kernova-dev.github.io/snow-at-llu/?at=court-side&season=summer&time=dusk) · [艺术楼门廊](https://kernova-dev.github.io/snow-at-llu/buildings.html#arts-entrance) · [凤凰餐厅花坛](https://kernova-dev.github.io/snow-at-llu/buildings.html#flower-circle)
 
 [从旗台看弘信楼](https://kernova-dev.github.io/snow-at-llu/buildings.html#hongxin-axis) · [图书馆石阶](https://kernova-dev.github.io/snow-at-llu/buildings.html#library-stairs) · [弘博楼前草坪](https://kernova-dev.github.io/snow-at-llu/buildings.html#lawn) · [校名石花坛](https://kernova-dev.github.io/snow-at-llu/buildings.html#stone)
 
@@ -103,6 +107,19 @@
 
 俯视影像来源为 Esri、Vantor、Earthstar Geographics 和 GIS 用户社区。校界参照 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)。仅作目视比对，建筑和道路在场景中独立建模。
 
+### 四季室外实景校准
+
+| 位置 | 可公开查看的材料 | 画面依据和估算范围 |
+| --- | --- | --- |
+| 南门、校名石与西南街角 | [抖音返校影像](https://www.douyin.com/video/7691002555459744683) · [校方寒假实拍](https://hqc.llu.edu.cn/info/1696/7231.htm) · [返校图集](https://www.sina.cn/news/detail/5350977881768003.html) · [B 站校园夜航](https://www.bilibili.com/video/av85494616/?t=20) | 不同年份的门楣有差异。采用较新照片中的浅色外包，较早影像用于看围栏和灯位。沿校名石排盆花，补上沿街楼顶、墙角的暖色轮廓光。商铺和花坛会变动。 |
+| 吕子桥与西岸 | [春日桥下花圃](https://hqc.llu.edu.cn/info/1696/5551.htm) · [桥上实拍](https://kygcx.llu.edu.cn/info/1342/25614.htm) · [校园打卡图文](https://www.sohu.com/a/582749925_121124316) · [校方校园视频](https://llxyzs.llu.edu.cn/xiaoyuan.MP4) | 参照桥脚绿地的弧线、两侧石象、横杆、木面、桥下桁架及垂柳。岸边高差、石象造型和花期按画面估计。 |
+| 逸夫图书馆、艺术楼和西侧环廊 | [健步走](https://www.llu.edu.cn/info/1191/68571.htm) · [图书馆侧面](https://xxyxdjyc.llu.edu.cn/info/1091/16752.htm) · [艺术系照片](https://ysx.llu.edu.cn/info/1288/1738.htm) · [西侧俯视图](https://www.arcgis.com/apps/mapviewer/index.html?center=111.1391,37.5819&level=18&basemap=satellite) | 图书馆侧阶能登上中间平台。艺术楼银柱之间的窗格、弧面、门扇与三阶入口参照实拍。环廊外梯在模型中通到平台。后方的椭圆铺地、苗圃和曲径按俯视轮廓绘制。正式楼名及楼梯具体尺寸仍待确认。 |
+| 弘信楼、弘礼楼、弘智楼与沿湖教学楼 | [西面夜照](https://www.sina.cn/news/detail/5350977881768003.html) · [春日植树](https://hqc.llu.edu.cn/info/1696/6181.htm) · [校园俯视图](https://www.arcgis.com/apps/mapviewer/index.html?center=111.1407,37.5814&level=18&basemap=satellite) · [冬日校园](https://hqc.llu.edu.cn/info/1696/7141.htm) | 用门楼四角估算弘信楼窗间距及窗高，按照片调整两侧门厅进深和灯光。东侧门前增加铺地、并排车位与低矮苗木。弘远楼三排屋面和楼间连廊按俯视图错开。门高、楼距、树种和车位数量有估计。 |
+| 转盘、宿舍外与广场西路 | [暑期绿化和道路](https://hqc.llu.edu.cn/info/1710/7471.htm) · [路缘与排水](https://hqc.llu.edu.cn/info/1696/6681.htm) · [秋季写生](https://ysx.llu.edu.cn/info/1288/2664.htm) · [校方校园视频](https://llxyzs.llu.edu.cn/xiaoyuan.MP4) | 斜街入口的横向台阶、树池、转盘花带、宿舍外侧修剪绿篱、行道树与路缘按地面照片和视频布置。逐株树木、街灯间距、路面标线和季节变化均有模拟。 |
+| 田径场和南区球场 | [体育系场馆介绍](https://tyx.llu.edu.cn/info/1560/9333.htm) · [开学典礼看台](https://xxyxdjyc.llu.edu.cn/info/1271/2801.htm) · [场地改造协调会](https://jjc.llu.edu.cn/info/1049/2615.htm) | 参照照片调整分区坐席和登台通道。南区按俯视图摆放 11 片篮球场和北侧可见的 3 片网球场。改造方案无法证明全部建成，最新场地划分、围网入口、灯杆和看台级数尚无实测。 |
+
+只参考无需登录或验证码即可查看的材料。小红书等平台未能公开核对的搜索结果未作为建模依据。新旧图为三维场景实机截图，实景资料保留来源链接。
+
 ### 室外绿化与台阶
 
 - [校方航拍](https://wlx.llu.edu.cn/info/2234/4444.htm)和[校内影像](https://llxyzs.llu.edu.cn/xiaoyuan.MP4)用于核对旗台、弘信楼门洞与两翼的位置。参考[返校照片](https://www.sina.cn/news/detail/5350977881768003.html)调整白色门楼、竖窗、格栅和入口两侧的绿篱。
@@ -161,7 +178,7 @@
 
 ### 建筑实机对照的取材
 
-[48 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。39 组室外对照中，35 组使用同一机位，另有 4 组随弘信楼门楼调整取景。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
+[60 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。51 组室外对照中，47 组使用同一机位，另有 4 组随弘信楼门楼调整取景。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
 
 | 区域 | 公开影像和资料 | 可对照的部分 |
 | --- | --- | --- |
