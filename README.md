@@ -1,6 +1,23 @@
 # 雪落吕院 · 吕梁学院四季漫游
 
-[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [96 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [130 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+
+## 从教学楼门前出发
+
+打开「校园地图 → 室外近景」，按教学楼、校门、花园、运动场或生活区找地点。到了可进入的门廊，点「进楼漫游」就从眼前的入口往里走。拖动视角或自己移动可以随时接手。
+
+| 想去哪里 | 从这里开始 |
+| --- | --- |
+| 弘博楼 | [A 座庭院](https://kernova-dev.github.io/snow-at-llu/?at=bo-sculpture&season=summer&time=day) · [从并排门进楼](https://kernova-dev.github.io/snow-at-llu/?at=bo-court&season=summer&time=day&walk=1) · [东侧门廊](https://kernova-dev.github.io/snow-at-llu/?at=bo-a-porch&season=autumn&time=day) · [B 座玻璃雨棚](https://kernova-dev.github.io/snow-at-llu/?at=bo-b-porch&season=summer&time=day) · [楼名墙下的冬季门帘](https://kernova-dev.github.io/snow-at-llu/?at=hongbo-door&season=winter&time=dusk) |
+| 弘毅楼和弘远楼 | [从 A 座登五级台阶](https://kernova-dev.github.io/snow-at-llu/?at=hongyi-a&season=winter&time=dusk&walk=1) · [双雨棚](https://kernova-dev.github.io/snow-at-llu/?at=yi-pair&season=summer&time=day) · [百叶墙下停车带](https://kernova-dev.github.io/snow-at-llu/?at=bicycle-bay&season=summer&time=day) · [弘远楼中排](https://kernova-dev.github.io/snow-at-llu/?at=yuan-porch&season=spring&time=day) |
+| 弘信楼、艺术楼和东侧两楼 | [弘信门楼台阶](https://kernova-dev.github.io/snow-at-llu/?at=xin-steps&season=spring&time=day) · [从东侧回望](https://kernova-dev.github.io/snow-at-llu/?at=xin-doors&season=autumn&time=dusk) · [艺术楼](https://kernova-dev.github.io/snow-at-llu/?at=arts-leaves&season=summer&time=day) · [弘礼楼](https://kernova-dev.github.io/snow-at-llu/?at=li-leaves&season=summer&time=day) · [弘智楼](https://kernova-dev.github.io/snow-at-llu/?at=zhi-porch&season=summer&time=day) |
+| 西门和临安路 | [巷口看西门](https://kernova-dev.github.io/snow-at-llu/?at=west-lane&season=summer&time=day) · [伸缩门](https://kernova-dev.github.io/snow-at-llu/?at=west-fold&season=summer&time=day) · [校内看门房](https://kernova-dev.github.io/snow-at-llu/?at=west-booth&season=spring&time=day) · [向临安路看](https://kernova-dev.github.io/snow-at-llu/?at=west-street&season=autumn&time=day) · [环路树池和车位](https://kernova-dev.github.io/snow-at-llu/?at=west-road&season=summer&time=day) |
+| 南门花园和大明湖 | [校名石旁的盆花](https://kernova-dev.github.io/snow-at-llu/?at=stone-side&season=autumn&time=day) · [俯瞰花园](https://kernova-dev.github.io/snow-at-llu/?at=parterre&season=summer&time=day) · [花带旁](https://kernova-dev.github.io/snow-at-llu/?at=entry-garden&season=autumn&time=day) · [湖边路口](https://kernova-dev.github.io/snow-at-llu/?at=willow-turn&season=summer&time=day) · [看喷泉](https://kernova-dev.github.io/snow-at-llu/?at=spray&season=summer&time=day) |
+| 球场和小路 | [原排球场](https://kernova-dev.github.io/snow-at-llu/?at=yi-volley&season=summer&time=day) · [五人制小球场](https://kernova-dev.github.io/snow-at-llu/?at=wenda-five&season=summer&time=day) · [球门后的围网](https://kernova-dev.github.io/snow-at-llu/?at=wenda-goal&season=autumn&time=day) · [场边器械](https://kernova-dev.github.io/snow-at-llu/?at=wenda-bars&season=spring&time=day) · [宿舍院内羽毛球场](https://kernova-dev.github.io/snow-at-llu/?at=shuttle&season=summer&time=day) · [匹克球练习区](https://kernova-dev.github.io/snow-at-llu/?at=pickle&season=summer&time=day) |
+
+[看 68 秒四季实机短片](https://kernova-dev.github.io/snow-at-llu/media/doorways-walk.mp4) · [拖动比较弘博楼入口](https://kernova-dev.github.io/snow-at-llu/buildings.html#bo-court) · [同一个入口看四季](https://kernova-dev.github.io/snow-at-llu/seasons.html?at=bo-court&season=summer&time=day)
+
+西门伸缩门保持合拢，想看另一侧请在「校门」里换位置。弘远楼北排可看外立面，进楼从中排开始。冬天湖面停喷。校园建筑和设施按不同时期的公开影像估绘，部分楼座、门位和球场现状仍待核实。
 
 ## 从南门进校，沿着围墙走走
 
@@ -10,13 +27,13 @@
 
 - [看车道和岗亭](https://kernova-dev.github.io/snow-at-llu/?at=gate-booth&season=autumn&time=dusk) · [从校内回望](https://kernova-dev.github.io/snow-at-llu/?at=gate-inside) · [从西侧通道出校](https://kernova-dev.github.io/snow-at-llu/?at=gate-out&season=spring&time=day) · [俯瞰广场](https://kernova-dev.github.io/snow-at-llu/?at=gate-wide&season=summer&time=day)
 - [西门示意](https://kernova-dev.github.io/snow-at-llu/?at=west-gate&season=summer&time=day) · [文韬苑北墙](https://kernova-dev.github.io/snow-at-llu/?at=north-wall&season=autumn&time=day) · [沿河围栏](https://kernova-dev.github.io/snow-at-llu/?at=river-fence&season=summer&time=day) · [河岸俯瞰](https://kernova-dev.github.io/snow-at-llu/?at=river-view&season=autumn&time=day) · [南侧围墙](https://kernova-dev.github.io/snow-at-llu/?at=south-wall&season=spring&time=day)
-- [62 秒实机短片](https://kernova-dev.github.io/snow-at-llu/media/gates-walk.mp4) · [新旧模型对照](https://kernova-dev.github.io/snow-at-llu/buildings.html#turnstile) · [扫码进校](https://kernova-dev.github.io/snow-at-llu/media/qr-gate.png)
+- [早期校门短片 · 62 秒](https://kernova-dev.github.io/snow-at-llu/media/gates-walk.mp4) · [新旧模型对照](https://kernova-dev.github.io/snow-at-llu/buildings.html#turnstile) · [扫码进校](https://kernova-dev.github.io/snow-at-llu/media/qr-gate.png)
 
 默认是冬季黄昏、中雪。冬季可以在「四季」面板打开「南门灯笼」，看主跨四盏、两侧各一盏的寒假布置。手机支持触控，也可以直接看短片。
 
 ## 走到怡丁轩
 
-在「校园地图」点「室外近景」，可从 48 个位置开始游览。进入近景时会保留当前季节和时段。手机上可在近景列表中上下滑动。
+在「校园地图」点「室外近景」，可从 100 个位置开始游览。进入近景时会保留当前季节和时段。手机上可在近景列表中上下滑动。
 
 - [手机扫码直达](media/qr-yidingxuan.png) · [从东南路口走到一楼](https://kernova-dev.github.io/snow-at-llu/?at=yidingxuan&season=winter&time=dusk&walk=1)会经过斑马线和南墙外的钢梯。转向采光棚，穿过玻璃门就到餐厅。途中可接手方向。
 - [夏天看楼顶红字](https://kernova-dev.github.io/snow-at-llu/?at=yiding-sign&season=summer&time=day) · [春天看东广场](https://kernova-dev.github.io/snow-at-llu/?at=yiding-east&season=spring&time=day) · [秋天从北侧上台阶](https://kernova-dev.github.io/snow-at-llu/?at=yiding-north&season=autumn&time=dusk) · [冬夜的南门](https://kernova-dev.github.io/snow-at-llu/?at=yiding-porch&season=winter&time=night)
@@ -32,7 +49,7 @@
 
 [春日东侧步道](https://kernova-dev.github.io/snow-at-llu/?at=greenway&season=spring&time=day) · [夏日湖畔黄昏](https://kernova-dev.github.io/snow-at-llu/?at=fountain&season=summer&time=dusk) · [秋日杨树林](https://kernova-dev.github.io/snow-at-llu/?at=poplars&season=autumn&time=day) · [冬夜弘信楼](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front&season=winter&time=night)
 
-[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 54 处地点的 648 张全高清画面。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
+[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 88 处地点的 1,056 张全高清画面。按「选地点」可按地域查找。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
 
 [春日图书馆侧阶](https://kernova-dev.github.io/snow-at-llu/?at=library-corner&season=spring&time=day) · [夏日吕子桥下](https://kernova-dev.github.io/snow-at-llu/?at=willow-arch&season=summer&time=day) · [秋日圆楼北园](https://kernova-dev.github.io/snow-at-llu/?at=west-curve&season=autumn&time=day) · [冬夜南门](https://kernova-dev.github.io/snow-at-llu/?at=gate-lights&season=winter&time=night)
 
@@ -112,9 +129,24 @@
 
 ## 创作说明
 
-本项目是独立制作的非官方三维四季漫游。默认冬季黄昏、中雪。校园轮廓、建筑和步道根据公开影像估算，楼高、楼距、绿化和室内陈设未做现场测绘。“雪景画册”的三幅图为参考实景生成的作品。“四季实机画册”、“楼内实机画册”和两段无声短片均由本项目三维场景渲染。场景未达到测绘级 1∶1 精度，请勿用于实地导航。
+本项目是独立制作的非官方三维四季漫游。默认冬季黄昏、中雪。校园轮廓、建筑和步道根据公开影像估算，楼高、楼距、绿化和室内陈设未做现场测绘。“雪景画册”的三幅图为参考实景生成的作品。“四季实机画册”、“楼内实机画册”和无声短片均由本项目三维场景渲染。场景未达到测绘级 1∶1 精度，请勿用于实地导航。
 
 ## 实景参考
+
+### 入口、校外街巷和支路
+
+| 地点 | 画面依据与估算范围 |
+| --- | --- |
+| 弘博楼 | [校方影像](https://llxyzs.llu.edu.cn/xiaoyuan.MP4)约 1 分 20 秒、3 分 40 秒至 3 分 47 秒可看草坪、楼名墙和庭院。结合[门前清雪](https://jzx.llu.edu.cn/info/1974/18902.htm)和[返校夜景](https://www.sina.cn/news/detail/5350977881768003.html)，把带雕塑和并排低门的一排推定为 A 座，面向草坪的一排推定为 B 座。门宽、雕塑细部及连廊通行方式未实测。 |
+| 弘毅楼 | [A 座合影](https://smkxx.llu.edu.cn/info/1182/20383.htm)能辨认五级石阶、深色砖柱、竖牌和浅色方柱。[C 区清雪](https://kygcx.llu.edu.cn/info/1182/15594.htm)能看到白色百叶两边的玻璃雨棚。[教学二区劳动照片](https://xsgzc.llu.edu.cn/info/1052/9309.htm)补充蓝色停车牌、车位白线与玻璃连接件。楼排对应、停车牌位置和车辆摆放按现场特征推定。 |
+| 弘信楼与艺术楼 | [建筑系毕业照](https://jzx.llu.edu.cn/info/1473/15352.htm)可见弘信楼通廊石阶、缓坡和柱脚。[艺术系迎新照](https://ysx.llu.edu.cn/info/1288/1738.htm)可见弧梁、银柱、电子屏、门扇和两侧固定窗。根据照片比例调整，屏上文字为迎新时的布置。 |
+| 弘礼楼、弘智楼和弘远楼 | 参照[门厅前合照](https://hzjlb.llu.edu.cn/info/1361/3981.htm)、[后勤道路实拍](https://hqc.llu.edu.cn/info/1710/7471.htm)、[金相比赛合影](https://www.llu.edu.cn/info/1221/55661.htm)调整门头、玻璃分格、门边圆柱和路口。弘远楼照片与各排的对应关系待核实。花园远景的实验楼编号参考[学校活动照片](https://www.llu.edu.cn/info/1191/71101.htm)和[历史楼名](https://wlx.llu.edu.cn/info/2540/11585.htm)，仅表现旧景。 |
+| 西门与环路 | [校方行车指南](https://www.llu.edu.cn/info/2031/19421.htm)提及西门。[多期俯视图](https://livingatlas.arcgis.com/wayback/#active=27982&mapCenter=111.137437%2C37.581189%2C18)用于确认横巷走向、附近楼体和围墙折点。[B 站环校骑行](https://www.bilibili.com/video/BV1NCk1zfEcs/?t=400)约 6 分 33 秒至 6 分 55 秒能看路面标线、排水口和路缘，镜头朝下。没有清晰的西门正面实拍，门房外观、伸缩门构造、车位数量均为估绘。 |
+| 南门花园与湖边 | [湖岸实景](https://www.llu.edu.cn/info/1191/71101.htm)、[校名石花坛](https://www.sina.cn/news/detail/5350977881768003.html)、[水面喷头](https://jzx.llu.edu.cn/info/1473/15352.htm)和[校方影像](https://llxyzs.llu.edu.cn/xiaoyuan.MP4)约 26 至 32 秒用于比对黄绿和紫红花带、水柱、挡车石球和双面交通标志。花色、盆花摆放、喷泉开停和季节切换由漫游模拟。 |
+| 宿舍与教学楼旁的小场地 | [体育系场地介绍](https://tyx.llu.edu.cn/info/1560/9333.htm)、[五人制比赛](https://zwx.llu.edu.cn/info/1301/8144.htm)、[匹克球课堂](https://www.llu.edu.cn/info/1221/72321.htm)和[场地改造意向](https://www.kuaituo6688.com/index.php?a=index&aid=110472&c=View&m=home)用于核对场地类型、草皮和网柱。弘毅楼南侧呈现两块原排球场。采购意向无法确认竣工情况。五人场与文达苑的对应关系、器械种类和匹克球场址均有推测。 |
+| 图书馆 | [正面及侧门照片](https://xcb.llu.edu.cn/info/1029/7034.htm)用于辨认弧形白墙、侧面玻璃门、窄窗、扶手和空调外机，横幅与电子屏内容因时间而异。 |
+
+参考照片和视频保留在来源网站。公开画册展示的是三维场景渲染，资料不足处在说明或漫游提示中标注。
 
 ### 校门和四周围墙
 
@@ -220,7 +252,7 @@
 
 ### 建筑实机对照的取材
 
-[96 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。87 组室外对照中，83 组使用同一机位，另有 4 组随弘信楼门楼调整取景。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
+[130 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。121 组室外画面包含同机位对照，以及随弘信楼门楼和弘博楼入口位置调整的视角。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
 
 | 区域 | 公开影像和资料 | 可对照的部分 |
 | --- | --- | --- |
