@@ -1,10 +1,22 @@
 # 雪落吕院 · 吕梁学院四季漫游
 
-[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [80 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [96 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+
+## 从南门进校，沿着围墙走走
+
+[穿过闸机进校](https://kernova-dev.github.io/snow-at-llu/?at=turnstile&walk=1) · [从学院路开始，夏季白天](https://kernova-dev.github.io/snow-at-llu/?at=gate&walk=1&season=summer&time=day) · [寒假夜景与灯笼](https://kernova-dev.github.io/snow-at-llu/?at=gate-lights&season=winter&time=night&lanterns=1)
+
+在「校园地图 → 室外近景」里选「穿过闸机进校」，会从玻璃摆闸前开始自动走。自己走时，对准两台机箱中间向前，摆闸会顺着行走方向打开。误入车道可以点「转到人行闸机」或按 E。全程从学院路口到图书馆约 599 米，按模型默认速度约 2 分 27 秒。
+
+- [看车道和岗亭](https://kernova-dev.github.io/snow-at-llu/?at=gate-booth&season=autumn&time=dusk) · [从校内回望](https://kernova-dev.github.io/snow-at-llu/?at=gate-inside) · [从西侧通道出校](https://kernova-dev.github.io/snow-at-llu/?at=gate-out&season=spring&time=day) · [俯瞰广场](https://kernova-dev.github.io/snow-at-llu/?at=gate-wide&season=summer&time=day)
+- [西门示意](https://kernova-dev.github.io/snow-at-llu/?at=west-gate&season=summer&time=day) · [文韬苑北墙](https://kernova-dev.github.io/snow-at-llu/?at=north-wall&season=autumn&time=day) · [沿河围栏](https://kernova-dev.github.io/snow-at-llu/?at=river-fence&season=summer&time=day) · [河岸俯瞰](https://kernova-dev.github.io/snow-at-llu/?at=river-view&season=autumn&time=day) · [南侧围墙](https://kernova-dev.github.io/snow-at-llu/?at=south-wall&season=spring&time=day)
+- [62 秒实机短片](https://kernova-dev.github.io/snow-at-llu/media/gates-walk.mp4) · [新旧模型对照](https://kernova-dev.github.io/snow-at-llu/buildings.html#turnstile) · [扫码进校](https://kernova-dev.github.io/snow-at-llu/media/qr-gate.png)
+
+默认是冬季黄昏、中雪。冬季可以在「四季」面板打开「南门灯笼」，看主跨四盏、两侧各一盏的寒假布置。手机支持触控，也可以直接看短片。
 
 ## 走到怡丁轩
 
-在「校园地图」点「室外近景」，可从 32 个位置开始游览。进入近景时会保留当前季节和时段。手机上可在近景列表中上下滑动。
+在「校园地图」点「室外近景」，可从 48 个位置开始游览。进入近景时会保留当前季节和时段。手机上可在近景列表中上下滑动。
 
 - [手机扫码直达](media/qr-yidingxuan.png) · [从东南路口走到一楼](https://kernova-dev.github.io/snow-at-llu/?at=yidingxuan&season=winter&time=dusk&walk=1)会经过斑马线和南墙外的钢梯。转向采光棚，穿过玻璃门就到餐厅。途中可接手方向。
 - [夏天看楼顶红字](https://kernova-dev.github.io/snow-at-llu/?at=yiding-sign&season=summer&time=day) · [春天看东广场](https://kernova-dev.github.io/snow-at-llu/?at=yiding-east&season=spring&time=day) · [秋天从北侧上台阶](https://kernova-dev.github.io/snow-at-llu/?at=yiding-north&season=autumn&time=dusk) · [冬夜的南门](https://kernova-dev.github.io/snow-at-llu/?at=yiding-porch&season=winter&time=night)
@@ -20,7 +32,7 @@
 
 [春日东侧步道](https://kernova-dev.github.io/snow-at-llu/?at=greenway&season=spring&time=day) · [夏日湖畔黄昏](https://kernova-dev.github.io/snow-at-llu/?at=fountain&season=summer&time=dusk) · [秋日杨树林](https://kernova-dev.github.io/snow-at-llu/?at=poplars&season=autumn&time=day) · [冬夜弘信楼](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front&season=winter&time=night)
 
-[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 42 处地点的 504 张全高清画面。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
+[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 54 处地点的 648 张全高清画面。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
 
 [春日图书馆侧阶](https://kernova-dev.github.io/snow-at-llu/?at=library-corner&season=spring&time=day) · [夏日吕子桥下](https://kernova-dev.github.io/snow-at-llu/?at=willow-arch&season=summer&time=day) · [秋日圆楼北园](https://kernova-dev.github.io/snow-at-llu/?at=west-curve&season=autumn&time=day) · [冬夜南门](https://kernova-dev.github.io/snow-at-llu/?at=gate-lights&season=winter&time=night)
 
@@ -30,7 +42,7 @@
 
 在楼内实机画册中拖动分隔线比较弘信楼的两版外观。点一张图放大，然后选“进入场景”或“手机扫码”，即可从图中的位置开始逛。也可以用手机扫[楼前进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-walk.png)或[晋绥广场进楼码](https://kernova-dev.github.io/snow-at-llu/media/qr-jinsui-walk.png)。
 
-从学院路南门出发，沿大明湖西岸走上吕子桥，经过英雄广场，走进逸夫图书馆二楼门厅。地图上可选 28 个地点。也可以从[弘信楼西面](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front)、[艺术楼琴房上空](https://kernova-dev.github.io/snow-at-llu/?at=arts-roof)、[东北转盘](https://kernova-dev.github.io/snow-at-llu/?at=market)开始，或从[北篮球场旁走进文韬苑](https://kernova-dev.github.io/snow-at-llu/?at=tao-room&walk=1)。
+从学院路南门出发，沿大明湖西岸走上吕子桥，经过英雄广场，走进逸夫图书馆二楼门厅。地图上可选 30 个地点。也可以从[弘信楼西面](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front)、[艺术楼琴房上空](https://kernova-dev.github.io/snow-at-llu/?at=arts-roof)、[东北转盘](https://kernova-dev.github.io/snow-at-llu/?at=market)开始，或从[北篮球场旁走进文韬苑](https://kernova-dev.github.io/snow-at-llu/?at=tao-room&walk=1)。
 
 ## 从弘信楼门口走进教室
 
@@ -103,6 +115,12 @@
 本项目是独立制作的非官方三维四季漫游。默认冬季黄昏、中雪。校园轮廓、建筑和步道根据公开影像估算，楼高、楼距、绿化和室内陈设未做现场测绘。“雪景画册”的三幅图为参考实景生成的作品。“四季实机画册”、“楼内实机画册”和两段无声短片均由本项目三维场景渲染。场景未达到测绘级 1∶1 精度，请勿用于实地导航。
 
 ## 实景参考
+
+### 校门和四周围墙
+
+[校方闸机近照](https://wzb.llu.edu.cn/info/1135/1810.htm)可见三台金属机箱、两条通道、玻璃闸板和红色灯圈。[学院路口的返校照](https://www.sina.cn/news/detail/5350977881768003.html)和[寒假夜景](https://hqc.llu.edu.cn/info/1696/7231.htm)用来核对石翼、门楣、侧跨和灯笼。[早期俯拍](https://gaokao.eol.cn/jiazhang/zhukao/202306/t20230607_2432721.shtml)可见外露钢架，模型保留近年照片中的浅色包板。两侧通道按可见一侧近照推算，屏幕和闸门动画只在本地演示，不拍摄、不识别人脸。
+
+对照[校园地图](https://www.llu.edu.cn/info/2031/19411.htm)、[基建部规划图](https://jjc.llu.edu.cn/info/1040/1391.htm)、[校方行车指南](https://www.llu.edu.cn/info/2031/19421.htm)和[周边俯视影像](https://www.arcgis.com/apps/mapviewer/index.html?center=111.1407,37.5814&level=18&basemap=satellite)，沿北排公寓、西侧街巷、学院路和东侧河道调整校园轮廓。西门的门房与伸缩门、围墙材料和柱距、河面高度及步桥细节均有推测。画面中的校界和通行方式只供虚拟游览。
 
 下表列出建模时实际对照过的公开材料。点击来源可看原站，取材用的原始照片、视频和卫星底图都不随网页分发。资料跨越多个年份，建筑外观优先参考能辨认地标的近期照片。
 
@@ -202,7 +220,7 @@
 
 ### 建筑实机对照的取材
 
-[80 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。71 组室外对照中，67 组使用同一机位，另有 4 组随弘信楼门楼调整取景。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
+[96 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。87 组室外对照中，83 组使用同一机位，另有 4 组随弘信楼门楼调整取景。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
 
 | 区域 | 公开影像和资料 | 可对照的部分 |
 | --- | --- | --- |
