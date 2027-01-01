@@ -1,6 +1,20 @@
 # 雪落吕院 · 吕梁学院四季漫游
 
-[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [130 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+[打开吕梁学院四季漫游](https://kernova-dev.github.io/snow-at-llu/) · [140 组校园建筑对照](https://kernova-dev.github.io/snow-at-llu/buildings.html) · [弘信楼前后对比与 100 张实机画面](https://kernova-dev.github.io/snow-at-llu/gallery.html) · [观看 74 秒进楼短片](https://kernova-dev.github.io/snow-at-llu/media/hongxin-309.mp4)
+
+## 从文华苑走到凤凰餐厅
+
+[西门正面 · 夏日阴天](https://kernova-dev.github.io/snow-at-llu/?at=phoenix-sign&season=summer&time=day&sky=cloudy) · [从宿舍区自动进楼](https://kernova-dev.github.io/snow-at-llu/?at=phoenix-path&season=summer&time=day&walk=1) · [新旧门头对照](https://kernova-dev.github.io/snow-at-llu/buildings.html#phoenix-sign) · [62 秒实机短片](https://kernova-dev.github.io/snow-at-llu/media/phoenix-walk.mp4)
+
+凤凰餐厅西门朝文华苑。先看两棵柳树之间的深色门头，再从路缘的坡口走到玻璃门前，门帘会向两侧收起。往南走是[灰砖墙和七道窗](https://kernova-dev.github.io/snow-at-llu/?at=phoenix-side&season=summer&time=day)，沿南墙转过楼角，到[东翼的白色钢梯](https://kernova-dev.github.io/snow-at-llu/?at=phoenix-steps&season=autumn&time=day)可以登上平台。站在[转盘花坛](https://kernova-dev.github.io/snow-at-llu/?at=flower-circle&season=summer&time=day)旁能同时看到楼梯塔、二层长窗和通高门廊。
+
+在「校园地图 → 室外近景 → 凤凰餐厅」可选 11 个视角。[从平台下楼走到西门](https://kernova-dev.github.io/snow-at-llu/?at=phoenix-stair&season=autumn&time=day&walk=1)会绕过南侧树带。打开「四季」可以切换阴天，或在冬季调节雪量。首次打开仍为冬季黄昏、中雪，链接指定的天气优先。
+
+### 门面和街道依据
+
+- [2025 年后勤餐厅图文](https://hqc.llu.edu.cn/info/1697/6691.htm)可见圆标、白字、门帘、路边坡口和两边的店铺。[2026 年后勤现场照](https://hqc.llu.edu.cn/info/1696/7291.htm)拍到了更多沿街店面。两次实拍左侧招牌不同，门边采用 2025 年的版本，右侧按后来的广角画面补全。
+- [迎新校园实拍](https://mp.weixin.qq.com/s/zE9B6Q1fdeYV5qjMNREKQg)和[后勤活动照片](https://hqc.llu.edu.cn/info/1696/5601.htm)用来核对灰砖墙、长短窗和楼顶红字。沿街树木、招牌字体和橱窗内的商品按照片估绘。
+- [暑期养护实拍](https://hqc.llu.edu.cn/info/1710/7471.htm)和[招生网校园视频](https://llxyzs.llu.edu.cn/xiaoyuan.MP4)显示了不同年份的东翼，模型保留较新的四字楼名。用[校园楼宇分布图](https://www.llu.edu.cn/info/2031/19411.htm)和[历年俯视影像](https://livingatlas.arcgis.com/wayback/#active=27982&mapCenter=111.137437%2C37.581189%2C18)估计折线轮廓、道路与绿地。楼高、钢梯级数、楼后设备和室内布局未经现场测量。
 
 ## 从教学楼门前出发
 
@@ -52,7 +66,7 @@
 
 [春日东侧步道](https://kernova-dev.github.io/snow-at-llu/?at=greenway&season=spring&time=day) · [夏日湖畔黄昏](https://kernova-dev.github.io/snow-at-llu/?at=fountain&season=summer&time=dusk) · [秋日杨树林](https://kernova-dev.github.io/snow-at-llu/?at=poplars&season=autumn&time=day) · [冬夜弘信楼](https://kernova-dev.github.io/snow-at-llu/?at=hongxin-front&season=winter&time=night)
 
-[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 88 处地点的 1,056 张全高清画面。按「选地点」可按地域查找。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
+[四季实机画册](https://kernova-dev.github.io/snow-at-llu/seasons.html) 收录 98 处地点的 1,176 张全高清画面。按「选地点」可按地域查找。选好景色后点“从这里开始漫游”，即可带着画面中的季节和时段入场。浏览画册时只加载当前大图和地点缩略图。
 
 [春日图书馆侧阶](https://kernova-dev.github.io/snow-at-llu/?at=library-corner&season=spring&time=day) · [夏日吕子桥下](https://kernova-dev.github.io/snow-at-llu/?at=willow-arch&season=summer&time=day) · [秋日圆楼北园](https://kernova-dev.github.io/snow-at-llu/?at=west-curve&season=autumn&time=day) · [冬夜南门](https://kernova-dev.github.io/snow-at-llu/?at=gate-lights&season=winter&time=night)
 
@@ -183,7 +197,7 @@
 | [教学区立柱](https://kernova-dev.github.io/snow-at-llu/?at=teaching-power&season=summer&time=day)与[汽车桩演示](https://kernova-dev.github.io/snow-at-llu/?at=ev-preview&season=summer&time=day) | 学生反馈提到教学楼附近集中充电 | 未核实具体教学楼或桩型。教学区借用已有停车带展示两轮车充电。未找到校内汽车充电桩的可靠点位或照片，只有打开汽车桩演示才显示设备和车位，切换到其他近景即收起。请勿据此寻找充电服务。 |
 | 田径场、球场、校园围栏 | [体育系场馆介绍](https://tyx.llu.edu.cn/info/1560/9333.htm) · [校运会](https://www.llu.edu.cn/info/1191/64621.htm) · [赛场围网](https://sxx.llu.edu.cn/info/1613/6788.htm) · [看台](https://smkxx.llu.edu.cn/info/1352/20513.htm) · [公寓旁球场](https://wzb.llu.edu.cn/info/1135/2561.htm) | 复原绿色菱形围网、活动网门、矮墙、旗台、南弯道大屏和主席台蓝玻璃。南区 11 片、北区 9 片按校方所列篮球场计。田径场南面的彩色场地仅按可见布局建模，未另计入校方数量。校界石柱、栏杆样式、各门的净宽和精确位置为估算。 |
 | 综合训练馆和攀岩墙 | [赛场图文](https://mp.weixin.qq.com/s/8099cDrRC8v_8CO_AbZcCw) · [团委现场](https://xtw.llu.edu.cn/info/2029/8189.htm) · [攀岩墙资料](https://gyzcc.llu.edu.cn/info/1014/6204.htm) | 按照片调整蓝白墙和成对高窗，三段攀岩墙位置与尺度为示意。 |
-| 弘毅楼、文华苑、文达苑、凤凰餐厅 | [弘毅楼门口](https://smkxx.llu.edu.cn/info/1182/20383.htm) · [文达苑合影](https://zwx.llu.edu.cn/info/1301/24965.htm) · [迎新图组](https://mp.weixin.qq.com/s/zE9B6Q1fdeYV5qjMNREKQg) · [餐厅正面](https://hqc.llu.edu.cn/info/1697/6691.htm) | 弘毅楼 A 按五级台阶和三组玻璃门制作，暂放南排。文华苑西排还原红砖边框与窗带。文达苑门前补了砖门套、楼名和横窗。凤凰餐厅南门采用深色门头与垂柳，灰砖墙与屋顶红字暂放西侧，朝向待核。 |
+| 弘毅楼、文华苑、文达苑、凤凰餐厅 | [弘毅楼门口](https://smkxx.llu.edu.cn/info/1182/20383.htm) · [文达苑合影](https://zwx.llu.edu.cn/info/1301/24965.htm) · [迎新图组](https://mp.weixin.qq.com/s/zE9B6Q1fdeYV5qjMNREKQg) · [餐厅正面](https://hqc.llu.edu.cn/info/1697/6691.htm) | 弘毅楼 A 按五级台阶和三组玻璃门制作，暂放南排。文华苑西排还原红砖边框与窗带。文达苑门前补了砖门套、楼名和横窗。凤凰餐厅西门朝文华苑，白字门头两旁有垂柳。沿西侧斜墙向南是五道长窗和两道短窗。 |
 
 ### 四季室外实景校准
 
@@ -256,7 +270,7 @@
 
 ### 建筑实机对照的取材
 
-[130 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。121 组室外画面包含同机位对照，以及随弘信楼门楼和弘博楼入口位置调整的视角。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
+[140 组新旧画面](https://kernova-dev.github.io/snow-at-llu/buildings.html)由同一个三维漫游的不同版本渲染。131 组室外画面包含同机位对照，以及随弘信楼门楼、弘博楼入口与凤凰餐厅西门位置调整的视角。9 组室内画面比较同一空间，视点随楼梯、门位和桌列调整。拖动分隔线看变化，点“从这里漫游”进入新版场景。实拍资料可通过每组旁边的参考链接查看。
 
 | 区域 | 公开影像和资料 | 可对照的部分 |
 | --- | --- | --- |
