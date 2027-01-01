@@ -14,8 +14,11 @@
 | 西门和临安路 | [巷口看西门](https://kernova-dev.github.io/snow-at-llu/?at=west-lane&season=summer&time=day) · [伸缩门](https://kernova-dev.github.io/snow-at-llu/?at=west-fold&season=summer&time=day) · [校内看门房](https://kernova-dev.github.io/snow-at-llu/?at=west-booth&season=spring&time=day) · [向临安路看](https://kernova-dev.github.io/snow-at-llu/?at=west-street&season=autumn&time=day) · [环路树池和车位](https://kernova-dev.github.io/snow-at-llu/?at=west-road&season=summer&time=day) |
 | 南门花园和大明湖 | [校名石旁的盆花](https://kernova-dev.github.io/snow-at-llu/?at=stone-side&season=autumn&time=day) · [俯瞰花园](https://kernova-dev.github.io/snow-at-llu/?at=parterre&season=summer&time=day) · [花带旁](https://kernova-dev.github.io/snow-at-llu/?at=entry-garden&season=autumn&time=day) · [湖边路口](https://kernova-dev.github.io/snow-at-llu/?at=willow-turn&season=summer&time=day) · [看喷泉](https://kernova-dev.github.io/snow-at-llu/?at=spray&season=summer&time=day) |
 | 球场和小路 | [原排球场](https://kernova-dev.github.io/snow-at-llu/?at=yi-volley&season=summer&time=day) · [五人制小球场](https://kernova-dev.github.io/snow-at-llu/?at=wenda-five&season=summer&time=day) · [球门后的围网](https://kernova-dev.github.io/snow-at-llu/?at=wenda-goal&season=autumn&time=day) · [场边器械](https://kernova-dev.github.io/snow-at-llu/?at=wenda-bars&season=spring&time=day) · [宿舍院内羽毛球场](https://kernova-dev.github.io/snow-at-llu/?at=shuttle&season=summer&time=day) · [匹克球练习区](https://kernova-dev.github.io/snow-at-llu/?at=pickle&season=summer&time=day) |
+| 田径场地下长廊 | [从赛台走上窗边平台](https://kernova-dev.github.io/snow-at-llu/?at=ping-match&to=ping-landing&season=summer&time=day) · [球台边](https://kernova-dev.github.io/snow-at-llu/?at=ping-match&season=summer&time=day) · [夜间练习区](https://kernova-dev.github.io/snow-at-llu/?at=ping-training&time=night) |
 
 [看 68 秒四季实机短片](https://kernova-dev.github.io/snow-at-llu/media/doorways-walk.mp4) · [拖动比较弘博楼入口](https://kernova-dev.github.io/snow-at-llu/buildings.html#bo-court) · [同一个入口看四季](https://kernova-dev.github.io/snow-at-llu/seasons.html?at=bo-court&season=summer&time=day)
+
+在「楼内漫游 → 场馆」选择「田径场地下长廊」。可以穿过挡板间的空隙、沿窗走到楼梯平台。长廊的室外入口暂未核实，选「出楼」会直接回到看台。
 
 西门伸缩门保持合拢，想看另一侧请在「校门」里换位置。弘远楼北排可看外立面，进楼从中排开始。冬天湖面停喷。校园建筑和设施按不同时期的公开影像估绘，部分楼座、门位和球场现状仍待核实。
 
@@ -110,7 +113,7 @@
 | 运动 | [从馆外走到池边](https://kernova-dev.github.io/snow-at-llu/?at=pool-deck&walk=1) · [标准泳池](https://kernova-dev.github.io/snow-at-llu/?at=pool-deck) · [出发台](https://kernova-dev.github.io/snow-at-llu/?at=pool-start) · [浅水区](https://kernova-dev.github.io/snow-at-llu/?at=pool-play) |
 | 餐厅 | [怡丁轩一楼新宇](https://kernova-dev.github.io/snow-at-llu/?at=canteen) · [二楼乐味](https://kernova-dev.github.io/snow-at-llu/?at=lewei) · [凤凰餐厅小笼蒸面](https://kernova-dev.github.io/snow-at-llu/?at=noodles) · [凤凰餐厅二楼](https://kernova-dev.github.io/snow-at-llu/?at=feng-upstairs) |
 
-楼内菜单有 15 组、222 个取景点，其中 69 个在弘信楼，同一间教室可能有多个视角。图书馆二楼门厅另列。只开放有代表性的空间。没有公开平面图的区域按照片和建筑外形估算，不能由模型推断真实寝室、楼梯或教室所在位置。
+楼内菜单有 16 组、230 个取景点，其中 69 个在弘信楼，同一间教室可能有多个视角。图书馆二楼门厅另列。只开放有代表性的空间。没有公开平面图的区域按照片和建筑外形估算，不能由模型推断真实寝室、楼梯或教室所在位置。
 
 ## 逛校园
 
@@ -141,7 +144,8 @@
 | 弘毅楼 | [A 座合影](https://smkxx.llu.edu.cn/info/1182/20383.htm)能辨认五级石阶、深色砖柱、竖牌和浅色方柱。[C 区清雪](https://kygcx.llu.edu.cn/info/1182/15594.htm)能看到白色百叶两边的玻璃雨棚。[教学二区劳动照片](https://xsgzc.llu.edu.cn/info/1052/9309.htm)补充蓝色停车牌、车位白线与玻璃连接件。楼排对应、停车牌位置和车辆摆放按现场特征推定。 |
 | 弘信楼与艺术楼 | [建筑系毕业照](https://jzx.llu.edu.cn/info/1473/15352.htm)可见弘信楼通廊石阶、缓坡和柱脚。[艺术系迎新照](https://ysx.llu.edu.cn/info/1288/1738.htm)可见弧梁、银柱、电子屏、门扇和两侧固定窗。根据照片比例调整，屏上文字为迎新时的布置。 |
 | 弘礼楼、弘智楼和弘远楼 | 参照[门厅前合照](https://hzjlb.llu.edu.cn/info/1361/3981.htm)、[后勤道路实拍](https://hqc.llu.edu.cn/info/1710/7471.htm)、[金相比赛合影](https://www.llu.edu.cn/info/1221/55661.htm)调整门头、玻璃分格、门边圆柱和路口。弘远楼照片与各排的对应关系待核实。花园远景的实验楼编号参考[学校活动照片](https://www.llu.edu.cn/info/1191/71101.htm)和[历史楼名](https://wlx.llu.edu.cn/info/2540/11585.htm)，仅表现旧景。 |
-| 西门与环路 | [校方行车指南](https://www.llu.edu.cn/info/2031/19421.htm)提及西门。[多期俯视图](https://livingatlas.arcgis.com/wayback/#active=27982&mapCenter=111.137437%2C37.581189%2C18)用于确认横巷走向、附近楼体和围墙折点。[B 站环校骑行](https://www.bilibili.com/video/BV1NCk1zfEcs/?t=400)约 6 分 33 秒至 6 分 55 秒能看路面标线、排水口和路缘，镜头朝下。没有清晰的西门正面实拍，门房外观、伸缩门构造、车位数量均为估绘。 |
+| 西门与环路 | [校方行车指南](https://www.llu.edu.cn/info/2031/19421.htm)提及西门。[多期俯视图](https://livingatlas.arcgis.com/wayback/#active=27982&mapCenter=111.137437%2C37.581189%2C18)用于确认横巷走向、附近楼体和围墙折点。[B 站环校骑行](https://www.bilibili.com/video/BV1NCk1zfEcs/?t=400)约 6 分 33 秒至 6 分 55 秒能看路面标线、排水口和路缘，镜头朝下。[校工会 2023 年的答复](https://xgh.llu.edu.cn/info/1603/17362.htm)提到当时西门重建尚未启动。未查到西门近期的清晰正面实拍，门房外观、伸缩门构造、车位数量均为估绘。 |
+| 地下乒乓球长廊 | [体育系场地介绍](https://tyx.llu.edu.cn/info/1560/9333.htm)列出 23 张球桌。[吕院杯实拍](https://kygcx.llu.edu.cn/info/1623/37884.htm)可辨红色弧形桌架、挡板、收球网、连排高窗和窗边楼梯。赛台和训练台的比例、各台摆放及楼梯的方位和级数为估算，未把长廊定位到某一扇外门。 |
 | 南门花园与湖边 | [湖岸实景](https://www.llu.edu.cn/info/1191/71101.htm)、[校名石花坛](https://www.sina.cn/news/detail/5350977881768003.html)、[水面喷头](https://jzx.llu.edu.cn/info/1473/15352.htm)和[校方影像](https://llxyzs.llu.edu.cn/xiaoyuan.MP4)约 26 至 32 秒用于比对黄绿和紫红花带、水柱、挡车石球和双面交通标志。花色、盆花摆放、喷泉开停和季节切换由漫游模拟。 |
 | 宿舍与教学楼旁的小场地 | [体育系场地介绍](https://tyx.llu.edu.cn/info/1560/9333.htm)、[五人制比赛](https://zwx.llu.edu.cn/info/1301/8144.htm)、[匹克球课堂](https://www.llu.edu.cn/info/1221/72321.htm)和[场地改造意向](https://www.kuaituo6688.com/index.php?a=index&aid=110472&c=View&m=home)用于核对场地类型、草皮和网柱。弘毅楼南侧呈现两块原排球场。采购意向无法确认竣工情况。五人场与文达苑的对应关系、器械种类和匹克球场址均有推测。 |
 | 图书馆 | [正面及侧门照片](https://xcb.llu.edu.cn/info/1029/7034.htm)用于辨认弧形白墙、侧面玻璃门、窄窗、扶手和空调外机，横幅与电子屏内容因时间而异。 |
